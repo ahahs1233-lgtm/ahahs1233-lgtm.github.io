@@ -1,0 +1,3749 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>أحمد ديجتل — تصميم تطبيقات ومواقع للمحلات</title>
+  <meta name="description" content="أحمد ديجتل — تصميم وتطوير تطبيقات الجوال والمواقع الإلكترونية للمحلات والمشاريع في العراق، من أول الفكرة إلى التسليم. اطلب مشروعك الآن.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ahahs1233-lgtm.github.io/">
+  <meta name="theme-color" content="#0f1322">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:url" content="https://ahahs1233-lgtm.github.io/">
+  <meta property="og:title" content="أحمد ديجتل — تصميم تطبيقات ومواقع للمحلات">
+  <meta property="og:description" content="تصميم وتطوير تطبيقات ومواقع للمحلات والمشاريع، من أول الفكرة إلى التسليم.">
+
+  <!-- استبدله بكود Search Console -->
+  <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE">
+
+  <!-- Google Fonts: Aref Ruqaa & Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "أحمد ديجتل",
+    "alternateName": "Ahmed Digital",
+    "url": "https://ahahs1233-lgtm.github.io/",
+    "telephone": "+9647746749901",
+    "sameAs": [
+      "https://instagram.com/ahmed.digital.iq"
+    ],
+    "areaServed": "IQ",
+    "description": "تصميم وتطوير تطبيقات ومواقع للمحلات والمشاريع، من أول الفكرة إلى التسليم"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-top: #0f1322;
+      --bg-bottom: #070911;
+      --card: #151a2c;
+      --marquee-bg: #161b2d;
+      --cream: #f2ead8;
+      --dim: #a8aaba;
+      --gold: #c9a24b;
+      --gold-deep: #b98a2e;
+      --gold-border: rgba(201, 162, 75, 0.35);
+      --gold-border-strong: rgba(201, 162, 75, 0.6);
+      --shadow-card: 0 20px 44px -16px rgba(0, 0, 0, 0.55);
+      --radius-card: 20px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+      --sc-glow: rgba(201, 162, 75, 0.24);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-bottom);
+      color: var(--cream);
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-top) 0%, #0b0e1a 45%, var(--bg-bottom) 100%);
+      color: var(--cream);
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      line-height: 1.75;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .display-font {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    @media (min-width: 760px) {
+      .container { padding: 0 32px; }
+    }
+
+    /* Subtle Floating Gold Dots */
+    .ambient-dots {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .ambient-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 162, 75, 0.55), rgba(201, 162, 75, 0));
+      animation: floatGoldDot 12s ease-in-out infinite;
+    }
+
+    .ambient-dot:nth-child(1) { width: 8px; height: 8px; top: 15%; right: 12%; animation-delay: 0s; }
+    .ambient-dot:nth-child(2) { width: 12px; height: 12px; top: 34%; left: 10%; animation-delay: -3s; }
+    .ambient-dot:nth-child(3) { width: 7px; height: 7px; top: 60%; right: 18%; animation-delay: -6s; }
+    .ambient-dot:nth-child(4) { width: 10px; height: 10px; top: 78%; left: 16%; animation-delay: -9s; }
+    .ambient-dot:nth-child(5) { width: 9px; height: 9px; top: 88%; right: 34%; animation-delay: -4.5s; }
+
+    @keyframes floatGoldDot {
+      0%, 100% { transform: translateY(0) scale(1); opacity: 0.35; }
+      50% { transform: translateY(-16px) scale(1.2); opacity: 0.85; }
+    }
+
+    /* Thin Gold Divider */
+    .gold-divider {
+      width: 100%;
+      max-width: 1120px;
+      height: 1px;
+      margin: 0 auto;
+      background: linear-gradient(90deg, transparent 0%, rgba(201, 162, 75, 0.32) 25%, rgba(201, 162, 75, 0.6) 50%, rgba(201, 162, 75, 0.32) 75%, transparent 100%);
+    }
+
+    /* Pill Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 26px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s var(--ease-spring), box-shadow 0.2s, background 0.2s, border-color 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: scale(0.97); }
+    .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+      color: var(--bg-bottom);
+      box-shadow: 0 10px 26px -8px rgba(201, 162, 75, 0.5);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -8px rgba(201, 162, 75, 0.65);
+    }
+
+    .btn-gold-outline {
+      background: transparent;
+      color: var(--gold);
+      border-color: var(--gold-border-strong);
+    }
+
+    .btn-gold-outline:hover {
+      background: rgba(201, 162, 75, 0.12);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Gold-Outlined Pill Badge */
+    .gold-pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(201, 162, 75, 0.08);
+      border: 1px solid var(--gold-border-strong);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(15, 19, 34, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(201, 162, 75, 0.22);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand-lockup {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px;
+      margin: -4px;
+      text-align: right;
+      font-family: inherit;
+      color: var(--cream);
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--gold), var(--gold-deep));
+      color: var(--bg-bottom);
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 22px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px -4px rgba(201, 162, 75, 0.45);
+      flex-shrink: 0;
+      line-height: 1;
+      padding-bottom: 3px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name-ar {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--cream);
+    }
+
+    .brand-name-en {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      direction: ltr;
+      text-align: right;
+      margin-top: 2px;
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .header-nav a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    .header-nav a::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.22s var(--ease-out);
+      border-radius: 2px;
+    }
+
+    .header-nav a:hover { color: var(--gold); }
+    .header-nav a:hover::after { width: 100%; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-wa-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(201, 162, 75, 0.08);
+      border: 1px solid var(--gold-border-strong);
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: transform 0.2s var(--ease-spring), background 0.2s, color 0.2s;
+      flex-shrink: 0;
+    }
+
+    .header-wa-btn:hover {
+      background: var(--gold);
+      color: var(--bg-bottom);
+      transform: scale(1.06);
+    }
+
+    .hamburger-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    @media (min-width: 760px) {
+      .header-nav { display: flex; }
+      .hamburger-btn { display: none; }
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: rgba(15, 19, 34, 0.98);
+      border-bottom: 1px solid var(--gold-border);
+      padding: 12px 20px 18px;
+    }
+
+    .mobile-drawer.is-open { display: block; }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer-links a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 12px;
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+
+    .mobile-drawer-links a:hover {
+      background: rgba(201, 162, 75, 0.12);
+      color: var(--gold);
+    }
+
+    /* SECTION 1 — HERO (Centered) */
+    .hero-section {
+      position: relative;
+      z-index: 1;
+      padding: 76px 0 84px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    @media (min-width: 760px) {
+      .hero-section {
+        padding: 108px 0 112px;
+      }
+    }
+
+    .hero-glow {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      transform: translate(-50%, -50%);
+      width: min(92vw, 660px);
+      height: min(92vw, 660px);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 162, 75, 0.16) 0%, rgba(201, 162, 75, 0) 68%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero-headline {
+      margin-top: 22px;
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: clamp(44px, 9.5vw, 82px);
+      line-height: 1.24;
+      font-weight: 700;
+    }
+
+    .hero-line-1 {
+      display: block;
+      color: var(--gold);
+    }
+
+    .hero-line-2 {
+      display: block;
+      color: var(--cream);
+    }
+
+    .hero-sub {
+      margin-top: 18px;
+      font-size: clamp(15.5px, 2.5vw, 19px);
+      font-weight: 600;
+      color: var(--dim);
+      max-width: 580px;
+      line-height: 1.8;
+    }
+
+    .hero-ctas {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* Looping Marquee Band */
+    .marquee-band {
+      position: relative;
+      z-index: 2;
+      background: var(--marquee-bg);
+      color: var(--gold);
+      border-top: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+      overflow: hidden;
+      padding: 13px 0;
+      direction: ltr;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeLoop 32s linear infinite;
+    }
+
+    .marquee-band:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding-right: 20px;
+      direction: rtl;
+      font-size: 14.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .marquee-bullet {
+      color: rgba(201, 162, 75, 0.72);
+    }
+
+    @keyframes marqueeLoop {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Shared Section Styles */
+    .section-block {
+      position: relative;
+      z-index: 1;
+      padding: 72px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: clamp(34px, 6.2vw, 50px);
+      line-height: 1.2;
+      color: var(--gold);
+    }
+
+    .section-sub {
+      margin-top: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--dim);
+    }
+
+    /* SECTION 2 — WORKS */
+    .works-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .filter-chip {
+      appearance: none;
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 8px 16px;
+      min-height: 40px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .filter-chip:hover { border-color: var(--gold); }
+
+    .filter-chip.is-active {
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--bg-bottom);
+      border-color: var(--gold);
+    }
+
+    .works-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .works-grid.has-multiple {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .work-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    @media (min-width: 600px) {
+      .work-card {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .work-card-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .work-meta-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .work-num {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .work-cat-chip {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: rgba(201, 162, 75, 0.1);
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+    }
+
+    .work-published-badge {
+      font-size: 11.5px;
+      font-weight: 900;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--bg-bottom);
+    }
+
+    .work-badge-demo {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: rgba(201, 162, 75, 0.1);
+      border: 1px solid var(--gold-border-strong);
+      color: var(--gold);
+    }
+
+    .work-title {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--cream);
+      overflow-wrap: anywhere;
+    }
+
+    .work-tagline {
+      margin-top: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--dim);
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+    }
+
+    .work-pills {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .work-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      line-height: 1.45;
+    }
+
+    .work-card-side {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .work-side-img-btn {
+      appearance: none;
+      background: #0b0e19;
+      border: 1px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 0;
+      cursor: zoom-in;
+      display: block;
+      position: relative;
+      overflow: hidden;
+      width: min(100%, 240px);
+      box-shadow: 0 18px 34px -10px rgba(0, 0, 0, 0.65);
+      transition: transform 0.22s var(--ease-spring), border-color 0.2s;
+    }
+
+    @media (min-width: 600px) {
+      .work-side-img-btn {
+        width: 174px;
+      }
+    }
+
+    .work-side-img-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .work-side-img-btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .work-side-img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .work-zoom-hint {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(7, 9, 17, 0.82);
+      border: 1px solid var(--gold-border-strong);
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .sc-work-zoom-btn {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      cursor: zoom-in;
+      display: block;
+      border-radius: 24px;
+    }
+
+    .sc-work-zoom-btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .work-monogram {
+      width: 136px;
+      height: 164px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #13192e 0%, #090c17 100%);
+      border: 1px solid var(--gold-border-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    .work-monogram::after {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border-radius: 12px;
+      border: 1px solid rgba(201, 162, 75, 0.22);
+      pointer-events: none;
+    }
+
+    .work-monogram-letter {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: 54px;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    .work-monogram-cat {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--dim);
+    }
+
+    /* SECTION 3 — SHOWCASE (100vh Embedded Swipe Showcase) */
+    .designs-wrapper {
+      position: relative;
+      z-index: 1;
+      padding-top: 64px;
+    }
+
+    .designs-intro {
+      text-align: center;
+      padding: 0 20px 26px;
+    }
+
+    .showcase-viewport {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+      touch-action: pan-y;
+      user-select: none;
+      -webkit-user-select: none;
+      color: var(--cream);
+      border-top: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .sc-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      opacity: 0;
+      transition: opacity 0.65s var(--ease-out);
+      pointer-events: none;
+      will-change: opacity;
+    }
+
+    .sc-bg.is-active { opacity: 1; }
+
+    .sc-glow {
+      position: absolute;
+      left: 50%;
+      top: 44%;
+      width: min(92vw, 640px);
+      height: min(92vw, 640px);
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--sc-glow) 0%, transparent 68%);
+      filter: blur(22px);
+      z-index: 1;
+      pointer-events: none;
+      transition: background 0.65s var(--ease-out);
+    }
+
+    .sc-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #scCanvasBack { z-index: 2; }
+    #scCanvasFront { z-index: 15; }
+
+    .sc-noise {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      mix-blend-mode: overlay;
+    }
+
+    .sc-giant-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .sc-giant-word {
+      font-weight: 900;
+      font-size: clamp(120px, 32vw, 370px);
+      line-height: 0.95;
+      white-space: nowrap;
+      color: rgba(201, 162, 75, 0.04);
+      -webkit-text-fill-color: rgba(201, 162, 75, 0.04);
+      -webkit-text-stroke: 1.5px rgba(201, 162, 75, 0.25);
+      transition: opacity 0.4s var(--ease-out);
+      will-change: transform, opacity;
+    }
+
+    @media (min-width: 760px) {
+      .sc-giant-word { -webkit-text-stroke-width: 2px; }
+    }
+
+    .sc-shell {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 18px 18px;
+    }
+
+    .sc-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sc-grid {
+      width: 100%;
+      max-width: 1020px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .sc-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        align-items: center;
+        gap: clamp(32px, 5vw, 72px);
+        padding: 0 56px;
+      }
+      .sc-hero-col { order: 2; }
+      .sc-info-col { order: 1; text-align: right; align-items: flex-start; }
+    }
+
+    .sc-hero-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      perspective: 1000px;
+    }
+
+    .sc-hero-stage {
+      transition: transform 0.46s var(--ease-spring), opacity 0.34s var(--ease-out);
+      will-change: transform, opacity;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sc-hero-parallax { will-change: transform; }
+
+    .sc-hero-bob {
+      animation: scBob 4.8s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    @keyframes scBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    /* Runtime Image Slide Visual */
+    .sc-work-img {
+      display: block;
+      max-width: min(82vw, 340px);
+      max-height: 40vh;
+      object-fit: contain;
+      border-radius: 24px;
+      box-shadow: 0 28px 54px -12px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(201, 162, 75, 0.28);
+    }
+
+    @media (min-width: 900px) {
+      .sc-work-img {
+        max-width: min(40vw, 440px);
+        max-height: 58vh;
+      }
+    }
+
+    /* Showcase Info */
+    .sc-info-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+      max-width: 460px;
+      transition: opacity 0.32s var(--ease-out), transform 0.36s var(--ease-out);
+      will-change: opacity, transform;
+    }
+
+    .sc-info-col.is-fading {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    .sc-title {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: clamp(28px, 6vw, 46px);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--cream);
+    }
+
+    .sc-tagline {
+      margin-top: 8px;
+      font-size: clamp(13.5px, 3vw, 17px);
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--dim);
+    }
+
+    .sc-chips {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    @media (min-width: 900px) {
+      .sc-chips { justify-content: flex-start; }
+    }
+
+    .sc-chip {
+      background: rgba(21, 26, 44, 0.72);
+      border: 1px solid var(--gold-border);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--cream);
+      backdrop-filter: blur(8px);
+    }
+
+    .sc-cta {
+      margin-top: 18px;
+    }
+
+    .sc-arrow { display: none; }
+
+    @media (min-width: 760px) {
+      .sc-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 20;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: rgba(21, 26, 44, 0.72);
+        border: 1px solid var(--gold-border-strong);
+        color: var(--gold);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        backdrop-filter: blur(10px);
+        transition: background 0.2s, transform 0.2s var(--ease-spring), color 0.2s;
+      }
+      .sc-arrow:hover {
+        background: var(--gold);
+        color: var(--bg-bottom);
+        transform: translateY(-50%) scale(1.07);
+      }
+      .sc-arrow--prev { right: 20px; }
+      .sc-arrow--next { left: 20px; }
+    }
+
+    .sc-bottom {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .sc-hint {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--dim);
+      transition: opacity 0.4s ease;
+    }
+
+    .sc-hint.is-hidden { opacity: 0; }
+
+    .sc-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .sc-dot-btn {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 8px 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+    }
+
+    .sc-dot-pip {
+      display: block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(201, 162, 75, 0.35);
+      transition: width 0.3s var(--ease-spring), background 0.3s;
+    }
+
+    .sc-dot-btn[aria-selected="true"] .sc-dot-pip {
+      width: 24px;
+      background: var(--gold);
+    }
+
+    /* SECTION 4 — PROCESS */
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 980px) {
+      .process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .process-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-card);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .process-num {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .process-title {
+      margin-top: 12px;
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: 24px;
+      color: var(--cream);
+    }
+
+    .process-desc {
+      margin-top: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--dim);
+      line-height: 1.75;
+    }
+
+    /* SECTION 5 — ABOUT */
+    .about-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-card);
+      padding: 30px 24px;
+      box-shadow: var(--shadow-card);
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 760px) {
+      .about-card { padding: 42px 44px; }
+    }
+
+    .about-text {
+      margin-top: 14px;
+      font-size: clamp(15.5px, 2.2vw, 18px);
+      font-weight: 600;
+      color: var(--dim);
+      line-height: 1.9;
+    }
+
+    .about-skills {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-chip {
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(201, 162, 75, 0.08);
+      border: 1px solid var(--gold-border-strong);
+      color: var(--cream);
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+
+    /* SECTION 6 — CONTACT */
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--gold-border-strong);
+      border-radius: 24px;
+      padding: 38px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 760px) {
+      .contact-card { padding: 52px 40px; }
+    }
+
+    .contact-heading {
+      font-family: 'Aref Ruqaa', 'Cairo', serif;
+      font-size: clamp(34px, 6vw, 50px);
+      color: var(--gold);
+    }
+
+    .contact-phone {
+      margin-top: 16px;
+      font-size: clamp(26px, 5vw, 42px);
+      font-weight: 900;
+      color: var(--cream);
+      direction: ltr;
+      display: inline-block;
+      letter-spacing: 0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .contact-btns {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .contact-ig {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 800;
+      direction: ltr;
+      padding: 6px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-border);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .contact-ig:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .page-footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 26px 20px 84px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--dim);
+    }
+
+    @media (min-width: 760px) {
+      .page-footer { padding-bottom: 36px; }
+    }
+
+    /* Floating Round Gold WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 50;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--bg-bottom);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 14px 30px -6px rgba(201, 162, 75, 0.55);
+      transition: transform 0.2s var(--ease-spring);
+    }
+
+    .floating-wa:hover { transform: scale(1.08); }
+
+    /* Hidden Admin Overlay */
+    .admin-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(7, 9, 17, 0.96);
+      color: var(--cream);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 20px 16px 40px;
+      display: none;
+      direction: rtl;
+    }
+
+    .admin-overlay.is-open { display: block; }
+
+    .admin-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--gold-border-strong);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .admin-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(201, 162, 75, 0.22);
+    }
+
+    .admin-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    .admin-back-btn {
+      appearance: none;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      min-height: 44px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    .admin-section-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .admin-desc {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--dim);
+      margin-bottom: 14px;
+    }
+
+    .admin-field { margin-bottom: 14px; }
+
+    .admin-label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--cream);
+      margin-bottom: 6px;
+    }
+
+    .admin-input,
+    .admin-select {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: #0b0e19;
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .admin-input:focus,
+    .admin-select:focus { border-color: var(--gold); }
+
+    .admin-input[type="file"] { padding: 10px 12px; font-size: 14px; }
+
+    .admin-preview-wrap {
+      margin-top: 10px;
+      display: none;
+      background: #0b0e19;
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .admin-preview-wrap.is-visible { display: block; }
+
+    .admin-preview-img {
+      max-width: 100%;
+      max-height: 180px;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    .admin-btn-primary {
+      appearance: none;
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--bg-bottom);
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .admin-btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .admin-btn-ghost {
+      appearance: none;
+      width: 100%;
+      min-height: 46px;
+      margin-top: 10px;
+      border: 1px solid var(--gold-border-strong);
+      border-radius: 12px;
+      background: transparent;
+      color: var(--gold);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .admin-alert {
+      display: none;
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+
+    .admin-alert.is-visible { display: block; }
+    .admin-alert--error { background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.4); color: #fecaca; }
+    .admin-alert--info { background: rgba(201, 162, 75, 0.16); border: 1px solid rgba(201, 162, 75, 0.45); color: #f2ead8; }
+    .admin-alert--success { background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.4); color: #bbf7d0; }
+
+    .admin-divider { height: 1px; background: rgba(201, 162, 75, 0.2); margin: 22px 0; }
+
+    .works-admin-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .work-admin-item {
+      background: #0b0e19;
+      border: 1px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .work-admin-row { display: flex; align-items: center; gap: 12px; }
+
+    .work-admin-thumb {
+      width: 54px;
+      height: 54px;
+      border-radius: 10px;
+      object-fit: cover;
+      background: var(--card);
+      flex-shrink: 0;
+    }
+
+    .work-admin-meta { flex: 1; min-width: 0; }
+
+    .work-admin-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--cream);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .work-admin-type { font-size: 12.5px; color: var(--dim); }
+
+    .work-admin-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .work-edit-btn {
+      appearance: none;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--gold-border-strong);
+      background: rgba(201, 162, 75, 0.12);
+      color: var(--gold);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .work-del-btn {
+      appearance: none;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      background: rgba(239, 68, 68, 0.12);
+      color: #fca5a5;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .admin-security-note {
+      margin-bottom: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(201, 162, 75, 0.08);
+      border: 1px solid var(--gold-border);
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--dim);
+    }
+
+    .work-confirm-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+      color: #fecaca;
+    }
+
+    .work-confirm-actions { display: flex; gap: 8px; }
+
+    .btn-sm-danger,
+    .btn-sm-cancel {
+      appearance: none;
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 0;
+    }
+
+    .btn-sm-danger { background: #dc2626; color: #ffffff; }
+    .btn-sm-cancel { background: rgba(255, 255, 255, 0.12); color: var(--cream); }
+
+    /* Touch-Zoom Lightbox Modal */
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background: rgba(7, 9, 17, 0.96);
+      display: none;
+      flex-direction: column;
+      direction: rtl;
+    }
+
+    .lightbox-overlay.is-open { display: flex; }
+
+    .lightbox-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(201, 162, 75, 0.22);
+      background: rgba(15, 19, 34, 0.92);
+      flex-shrink: 0;
+    }
+
+    .lightbox-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--cream);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1 1 160px;
+      min-width: 0;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lightbox-btn {
+      appearance: none;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--gold-border);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close-btn {
+      appearance: none;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      border: 0;
+      color: var(--bg-bottom);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .lightbox-stage {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      transform-origin: center center;
+      will-change: transform;
+      pointer-events: auto;
+      -webkit-user-drag: none;
+    }
+
+    .lightbox-footer {
+      text-align: center;
+      padding: 10px 16px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--dim);
+      flex-shrink: 0;
+    }
+
+    .noscript-box {
+      background: var(--card);
+      color: var(--cream);
+      border: 1px solid var(--gold-border);
+      padding: 28px 22px;
+      max-width: 720px;
+      margin: 24px auto;
+      border-radius: 20px;
+      line-height: 1.85;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ambient-dot,
+      .marquee-track,
+      .sc-hero-bob { animation: none !important; }
+      .sc-bg,
+      .sc-hero-stage,
+      .sc-info-col,
+      .sc-giant-word { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Subtle Floating Gold Dots -->
+  <div class="ambient-dots" aria-hidden="true">
+    <span class="ambient-dot"></span>
+    <span class="ambient-dot"></span>
+    <span class="ambient-dot"></span>
+    <span class="ambient-dot"></span>
+    <span class="ambient-dot"></span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button id="brandBtn" class="brand-lockup" type="button" aria-label="أحمد ديجتل">
+        <span class="brand-mark" aria-hidden="true">أ</span>
+        <span class="brand-text">
+          <span class="brand-name-ar">أحمد ديجتل</span>
+          <span class="brand-name-en">AHMED DIGITAL</span>
+        </span>
+      </button>
+
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="#home">الرئيسية</a>
+        <a href="#apps">التطبيقات</a>
+        <a href="#ads">الإعلانات</a>
+        <a href="#designs">المعرض</a>
+        <a href="#about">عني</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          id="headerIgBtn"
+          class="header-wa-btn"
+          href="https://instagram.com/ahmed.digital.iq"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="إنستغرام ahmed.digital.iq"
+        >
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a
+          class="header-wa-btn"
+          href="https://wa.me/9647746749901"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="تواصل واتساب"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.08.17-.2.74-.86.94-1.15.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.71-.16 1.39z"/>
+          </svg>
+        </a>
+        <button id="hamburgerBtn" class="hamburger-btn" type="button" aria-label="القائمة" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-drawer-links" aria-label="قائمة الجوال">
+        <a href="#home">الرئيسية</a>
+        <a href="#apps">التطبيقات</a>
+        <a href="#ads">الإعلانات</a>
+        <a href="#designs">المعرض</a>
+        <a href="#about">عني</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1 — HERO -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="gold-pill-badge">متاح لمشاريع جديدة</span>
+        <h1 class="hero-headline">
+          <span class="hero-line-1">نحوّل فكرتك</span>
+          <span class="hero-line-2">إلى تطبيق وموقع</span>
+        </h1>
+        <p class="hero-sub">
+          تصميم وتطوير تطبيقات ومواقع للمحلات والمشاريع، من أول الفكرة إلى التسليم.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="https://wa.me/9647746749901" target="_blank" rel="noopener noreferrer">احجز مشروعك</a>
+          <a class="btn btn-gold-outline" href="#apps">شوف أعمالي</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE 1 -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>تصميم واجهات</span><span class="marquee-bullet">•</span>
+          <span>تطوير تطبيقات</span><span class="marquee-bullet">•</span>
+          <span>متاجر إلكترونية</span><span class="marquee-bullet">•</span>
+          <span>هوية بصرية</span><span class="marquee-bullet">•</span>
+          <span>إعلانات</span><span class="marquee-bullet">•</span>
+        </div>
+        <div class="marquee-group">
+          <span>تصميم واجهات</span><span class="marquee-bullet">•</span>
+          <span>تطوير تطبيقات</span><span class="marquee-bullet">•</span>
+          <span>متاجر إلكترونية</span><span class="marquee-bullet">•</span>
+          <span>هوية بصرية</span><span class="marquee-bullet">•</span>
+          <span>إعلانات</span><span class="marquee-bullet">•</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2A — APPS -->
+    <section id="apps" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-heading">التطبيقات</h2>
+          <p class="section-sub">تطبيقات المتاجر والمطاعم — مشاريع منشورة ونماذج تجريبية</p>
+        </div>
+
+        <div id="appsFilters" class="works-filters" role="tablist" aria-label="تصفية التطبيقات"></div>
+        <div id="appsGrid" class="works-grid"></div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 2B — ADS -->
+    <section id="ads" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-heading">الإعلانات</h2>
+          <p class="section-sub">تصاميم إعلانية مخصصة للمحلات والبراندات العراقية</p>
+        </div>
+
+        <div id="adsFilters" class="works-filters" role="tablist" aria-label="تصفية الإعلانات"></div>
+        <div id="adsGrid" class="works-grid"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE 2 (Work Names) -->
+    <div class="marquee-band" aria-hidden="true">
+      <div id="worksMarqueeTrack" class="marquee-track"></div>
+    </div>
+
+    <!-- SECTION 3 — SHOWCASE (100vh Swipe-Driven) -->
+    <section id="designs" class="designs-wrapper">
+      <div class="designs-intro">
+        <h2 class="section-heading">المعرض التفاعلي</h2>
+        <p class="section-sub">اسحب يمين ويسار أو اضغط على أي صورة للتكبير</p>
+      </div>
+
+      <div id="showcaseViewport" class="showcase-viewport" aria-label="معرض التصاميم التفاعلي">
+        <div id="scBgA" class="sc-bg is-active" aria-hidden="true"></div>
+        <div id="scBgB" class="sc-bg" aria-hidden="true"></div>
+        <div id="scGlow" class="sc-glow" aria-hidden="true"></div>
+        <canvas id="scCanvasBack" class="sc-canvas" aria-hidden="true"></canvas>
+        <div class="sc-noise" aria-hidden="true"></div>
+
+        <div class="sc-giant-wrap" aria-hidden="true">
+          <div id="scGiantWord" class="sc-giant-word"></div>
+        </div>
+
+        <div class="sc-shell">
+          <div></div>
+          <div class="sc-stage">
+            <div class="sc-grid">
+              <div class="sc-hero-col">
+                <div id="scHeroStage" class="sc-hero-stage">
+                  <div id="scHeroParallax" class="sc-hero-parallax">
+                    <div id="scHeroBob" class="sc-hero-bob"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="scInfoCol" class="sc-info-col">
+                <h3 id="scTitle" class="sc-title"></h3>
+                <p id="scTagline" class="sc-tagline"></p>
+                <div id="scChips" class="sc-chips"></div>
+                <button id="scCta" class="btn btn-gold sc-cta" type="button">عرض الصورة مكبّرة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sc-bottom">
+            <div id="scHint" class="sc-hint">‹ اسحب يمين ويسار ›</div>
+            <div id="scDots" class="sc-dots" role="tablist" aria-label="التنقل بين التصاميم"></div>
+          </div>
+        </div>
+
+        <button id="scPrevArrow" class="sc-arrow sc-arrow--prev" type="button" aria-label="التصميم السابق">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+        <button id="scNextArrow" class="sc-arrow sc-arrow--next" type="button" aria-label="التصميم التالي">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <canvas id="scCanvasFront" class="sc-canvas" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — PROCESS -->
+    <section id="process" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-heading">كيف نشتغل</h2>
+          <p class="section-sub">من الفكرة إلى التسليم</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-num">01</div>
+            <h3 class="process-title">الفكرة</h3>
+            <p class="process-desc">نتفق شنو التطبيق يحل، ولمن، وشنو أهم شي فيه.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-num">02</div>
+            <h3 class="process-title">التصميم</h3>
+            <p class="process-desc">أرسم الشاشات وتجربة الاستخدام قبل أي سطر برمجة، وتشوفها وتوافق عليها.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-num">03</div>
+            <h3 class="process-title">البناء</h3>
+            <p class="process-desc">أطوّر التطبيق وأختبره على جوالات حقيقية وأعدّل التفاصيل الصغيرة.</p>
+          </article>
+          <article class="process-card">
+            <div class="process-num">04</div>
+            <h3 class="process-title">التسليم</h3>
+            <p class="process-desc">تستلم التطبيق جاهز للنشر، مع فترة تعديلات بعد التسليم.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 5 — ABOUT -->
+    <section id="about" class="section-block">
+      <div class="container">
+        <div class="about-card">
+          <h2 class="section-heading">عني</h2>
+          <p class="about-text">
+            أنا أحمد، أبني تطبيقات جوال ومواقع من أول الفكرة إلى آخر تفصيل. أفهم المشروع، أرسم الشاشات وأنظّم التجربة، وأطوّر وأختبر لحد ما يطلع نظيف وسريع وسهل. إذا عندك فكرة — أو شفت شغل هنا وأعجبك — كلّمني ونتكلم.
+          </p>
+          <div class="about-skills">
+            <span class="skill-chip">تصميم واجهات</span>
+            <span class="skill-chip">تطوير تطبيقات</span>
+            <span class="skill-chip">تجربة المستخدم</span>
+            <span class="skill-chip">متاجر إلكترونية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    <!-- SECTION 6 — CONTACT -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="contact-heading">عندك فكرة؟</h2>
+          <div>
+            <span class="contact-phone">+964 774 674 9901</span>
+          </div>
+          <div class="contact-btns">
+            <a class="btn btn-gold" href="https://wa.me/9647746749901" target="_blank" rel="noopener noreferrer">واتساب</a>
+            <a class="btn btn-gold-outline" href="tel:+9647746749901">اتصل بينا</a>
+          </div>
+          <div>
+            <a id="contactIgLink" class="contact-ig" href="https://instagram.com/ahmed.digital.iq" target="_blank" rel="noopener noreferrer" aria-label="حساب إنستغرام ahmed.digital.iq">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>ahmed.digital.iq</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    أحمد ديجتل © 2026 — معرض أعمال · تطبيقات ومواقع
+  </footer>
+
+  <!-- Floating Round Gold WhatsApp Button Across All Sections -->
+  <a
+    class="floating-wa"
+    href="https://wa.me/9647746749901"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="تواصل عبر واتساب"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.08.17-.2.74-.86.94-1.15.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.71-.16 1.39z"/>
+    </svg>
+  </a>
+
+  <!-- IMAGE ZOOM LIGHTBOX -->
+  <div id="lightboxOverlay" class="lightbox-overlay" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-topbar">
+      <div id="lightboxTitle" class="lightbox-title">معاينة العمل</div>
+      <div class="lightbox-controls">
+        <button id="lbZoomOutBtn" class="lightbox-btn" type="button" aria-label="تصغير">−</button>
+        <button id="lbZoomResetBtn" class="lightbox-btn" type="button" aria-label="إعادة الضبط">100%</button>
+        <button id="lbZoomInBtn" class="lightbox-btn" type="button" aria-label="تكبير">+</button>
+        <button id="lbCloseBtn" class="lightbox-close-btn" type="button" aria-label="إغلاق المعاينة">✕ إغلاق</button>
+      </div>
+    </div>
+    <div id="lightboxStage" class="lightbox-stage">
+      <img id="lightboxImg" class="lightbox-img" alt="">
+    </div>
+    <div class="lightbox-footer">اضغط مرتين على الصورة أو باعد أصابعك للتكبير والتحريك</div>
+  </div>
+
+  <!-- HIDDEN ADMIN OVERLAY -->
+  <section id="adminOverlay" class="admin-overlay" aria-label="لوحة إدارة الأعمال" aria-hidden="true">
+    <div class="admin-card">
+      <div class="admin-head">
+        <h2 class="admin-title">إدارة أعمال أحمد ديجتل</h2>
+        <button id="adminCloseBtn" class="admin-back-btn" type="button">رجوع للموقع</button>
+      </div>
+
+      <div id="adminAlert" class="admin-alert" role="alert"></div>
+
+      <!-- Token Auth View -->
+      <div id="adminAuthView">
+        <p class="admin-desc">
+          أدخل رمز الوصول الشخصي لـ GitHub (Fine-grained PAT) بصلاحية <strong>Contents: Read and write</strong> على مستودع الموقع للبدء بنشر وتعديل وحذف الأعمال.
+        </p>
+        <div class="admin-security-note">
+          تنبيه أمني: إخفاء اللوحة ليس حماية بحد ذاته؛ التحقق الفعلي من الصلاحيات يتم عبر GitHub API. يُحفظ الرمز في ذاكرة الصفحة المؤقتة فقط ولا يُخزّن في المتصفح أو الكود أو الروابط.
+        </div>
+        <form id="tokenForm">
+          <div class="admin-field">
+            <label class="admin-label" for="ghTokenInput">رمز GitHub الشخصي</label>
+            <input
+              id="ghTokenInput"
+              class="admin-input"
+              type="password"
+              dir="ltr"
+              autocomplete="off"
+              placeholder="github_pat_..."
+              required
+            >
+          </div>
+          <button id="verifyTokenBtn" class="admin-btn-primary" type="submit">تحقق وفتح الإدارة</button>
+        </form>
+      </div>
+
+      <!-- Authenticated Management View -->
+      <div id="adminPanelView" style="display: none;">
+        <h3 id="adminFormHeading" class="admin-section-title">إضافة عمل جديد</h3>
+        <form id="addWorkForm">
+          <div class="admin-field">
+            <label class="admin-label" for="workSectionSelect">القسم</label>
+            <select id="workSectionSelect" class="admin-select">
+              <option value="apps">التطبيقات</option>
+              <option value="ads">الإعلانات</option>
+            </select>
+          </div>
+
+          <div class="admin-field">
+            <label class="admin-label" for="workImageInput">صورة العمل (JPG / PNG / WebP — حتى 10MB)</label>
+            <input id="workImageInput" class="admin-input" type="file" accept="image/jpeg,image/png,image/webp">
+            <div id="workPreviewWrap" class="admin-preview-wrap">
+              <img id="workPreviewImg" class="admin-preview-img" alt="معاينة الصورة">
+            </div>
+          </div>
+
+          <div class="admin-field">
+            <label class="admin-label" for="workTitleInput">عنوان العمل</label>
+            <input id="workTitleInput" class="admin-input" type="text" maxlength="80" placeholder="مثال: إعلان عطور">
+          </div>
+
+          <button id="publishWorkBtn" class="admin-btn-primary" type="submit">نشر العمل</button>
+          <button id="cancelEditBtn" class="admin-btn-ghost" type="button" style="display: none;">إلغاء التعديل</button>
+        </form>
+
+        <div class="admin-divider"></div>
+
+        <h3 class="admin-section-title">الأعمال المنشورة</h3>
+        <div id="worksAdminList" class="works-admin-list"></div>
+
+        <div class="admin-divider"></div>
+        <button id="clearTokenBtn" class="admin-btn-ghost" type="button">تسجيل الخروج ومسح الرمز</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crawlable Summary for Non-JS Agents -->
+  <noscript>
+    <div class="noscript-box" dir="rtl">
+      <h1>أحمد ديجتل — تصميم تطبيقات ومواقع للمحلات</h1>
+      <p>تصميم وتطوير تطبيقات ومواقع للمحلات والمشاريع، من أول الفكرة إلى التسليم: تصميم واجهات، تطوير تطبيقات، متاجر إلكترونية، هوية بصرية، وإعلانات.</p>
+      <h2>التطبيقات</h2>
+      <ul>
+        <li>تطبيق كوزمتك خالد المهندس (شغل حقيقي)</li>
+        <li>تطبيق ذوق للمطاعم (نموذج تجريبي)</li>
+        <li>ميزون عود للعطور (نموذج تجريبي)</li>
+        <li>Thread Theory للملابس (نموذج تجريبي)</li>
+      </ul>
+      <h2>الإعلانات</h2>
+      <p>إعلان قهوة، إعلان مطعم، إعلان محل ورد، إعلان عطور، إعلان ملابس، إعلان عبايات.</p>
+      <p>للتواصل: واتساب والهاتف +964 774 674 9901 — إنستغرام ahmed.digital.iq</p>
+    </div>
+  </noscript>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var WA_NUMBER = '9647746749901';
+      var IG_DOMAIN = 'instagram.com';
+      var IG_HANDLE = 'ahmed.digital.iq';
+      var IG_URL = 'https://' + IG_DOMAIN + '/' + IG_HANDLE;
+      var GH_OWNER = 'ahahs1233-lgtm';
+      var GH_REPO = 'ahahs1233-lgtm.github.io';
+      var GH_API = 'https://api.github.com';
+      var LEGACY_TOKEN_KEY = 'ad_gh';
+
+      // Clear any token stored in browser storage by older versions
+      try { localStorage.removeItem(LEGACY_TOKEN_KEY); } catch (e) {}
+      try { sessionStorage.removeItem(LEGACY_TOKEN_KEY); } catch (e) {}
+
+      // In-memory only session token (never persisted to localStorage/sessionStorage/URL)
+      var adminSessionToken = '';
+      var editingIndex = -1;
+      var editingOriginalItem = null;
+
+      var ALLOWED_SECTIONS = { apps: true, ads: true };
+      var ALLOWED_TYPES = {
+        'تصاميم': true,
+        'تطبيقات': true,
+        'متجر': true,
+        'مطاعم': true,
+        'تعليمي': true,
+        'إنتاجية': true,
+        'صحي': true,
+        'أخرى': true
+      };
+      var ALLOWED_BADGES = { '': true, 'شغل حقيقي': true, 'نموذج تجريبي': true };
+      var MAX_RAW_FILE_BYTES = 10 * 1024 * 1024;
+      var MAX_COMPRESSED_BYTES = 1.5 * 1024 * 1024;
+
+      // Fallback mirror of d8f2.json strictly for file:// local opening when fetch is blocked
+      var FALLBACK_WORKS = [
+        {
+          id: 'app-khaled',
+          section: 'apps',
+          img: 'p1.jpg',
+          title: 'تطبيق كوزمتك خالد المهندس',
+          type: 'متجر',
+          badge: 'شغل حقيقي',
+          tagline: 'جمالكِ الطبيعي يستحق الأفضل.. متجر كامل بيد زبونك، من التصفح للطلب',
+          pills: ['منتجات أصلية 100%', 'طلبات عبر واتساب', 'متوفر على آبل ستور'],
+          giantWord: 'كوزمتك'
+        },
+        {
+          id: 'app-thawq',
+          section: 'apps',
+          img: 'p3.jpg',
+          title: 'تطبيق ذوق للمطاعم',
+          type: 'مطاعم',
+          badge: 'نموذج تجريبي',
+          tagline: 'نموذج تجريبي لتطبيق مطاعم: منيو كامل بالأسعار وسلة طلبات للتوصيل أو الاستلام',
+          pills: ['منيو بالأسعار', 'سلة طلبات', 'توصيل أو استلام'],
+          giantWord: 'ذوق'
+        },
+        {
+          id: 'app-maison-oud',
+          section: 'apps',
+          img: 'p2.jpg',
+          title: 'ميزون عود للعطور',
+          type: 'متجر',
+          badge: 'نموذج تجريبي',
+          tagline: 'نموذج تجريبي لمتجر عطور فاخرة: تصفح العطور والطلب مع توصيل لكل المحافظات',
+          pills: ['متجر عطور فاخرة', 'دفع عند الاستلام', 'توصيل لكل المحافظات'],
+          giantWord: 'ميزون عود'
+        },
+        {
+          id: 'app-thread-theory',
+          section: 'apps',
+          img: 'p4.jpg',
+          title: 'Thread Theory للملابس',
+          type: 'متجر',
+          badge: 'نموذج تجريبي',
+          tagline: 'نموذج تجريبي لمتجر ملابس عصري: عرض الموديلات والأسعار وتفاصيل كل قطعة',
+          pills: ['تصميم يشد الزبون', 'أسعار واضحة', 'تفاصيل كل قطعة'],
+          giantWord: 'Thread Theory'
+        },
+        {
+          id: 'ad-coffee',
+          section: 'ads',
+          img: 'p6.jpg',
+          title: 'إعلان قهوة',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني احترافي للمقاهي ومحمصات القهوة',
+          pills: ['تصميم إعلاني', 'هوية بصرية', 'جاهز للنشر'],
+          giantWord: 'قهوة'
+        },
+        {
+          id: 'ad-restaurant',
+          section: 'ads',
+          img: 'p10.jpg',
+          title: 'إعلان مطعم',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني شهي للمطاعم والأكلات العراقية والعزائم',
+          pills: ['تصميم إعلاني', 'جذب الزبائن', 'جاهز للنشر'],
+          giantWord: 'مطعم'
+        },
+        {
+          id: 'ad-flowers',
+          section: 'ads',
+          img: 'p8.jpg',
+          title: 'إعلان محل ورد',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني أنيق لمحلات الورود وتنسيق الباقات',
+          pills: ['تصميم إعلاني', 'تغليف فاخر', 'جاهز للنشر'],
+          giantWord: 'ورد'
+        },
+        {
+          id: 'ad-perfume',
+          section: 'ads',
+          img: 'p9.jpg',
+          title: 'إعلان عطور',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني فاخر لمتاجر العطور الشرقية والهدايا',
+          pills: ['تصميم إعلاني', 'طابع فاخر', 'جاهز للنشر'],
+          giantWord: 'عطور'
+        },
+        {
+          id: 'ad-fashion',
+          section: 'ads',
+          img: 'p7.jpg',
+          title: 'إعلان ملابس',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني عصري لمتاجر الأزياء والتشكيلات الجديدة',
+          pills: ['تصميم إعلاني', 'عرض موديلات', 'جاهز للنشر'],
+          giantWord: 'ملابس'
+        },
+        {
+          id: 'ad-abayas',
+          section: 'ads',
+          img: 'p5.jpg',
+          title: 'إعلان عبايات',
+          type: 'تصاميم',
+          badge: '',
+          tagline: 'تصميم إعلاني راقٍ لمتاجر العبايات والتفصيل الخاص',
+          pills: ['تصميم إعلاني', 'أناقة فاخرة', 'جاهز للنشر'],
+          giantWord: 'عبايات'
+        }
+      ];
+
+      function safeText(val, maxLen) {
+        var s = String(val == null ? '' : val).replace(/[\u0000-\u001F\u007F]/g, '').trim();
+        return maxLen && s.length > maxLen ? s.slice(0, maxLen) : s;
+      }
+
+      function safeImageSrc(img) {
+        if (!img || typeof img !== 'string') return '';
+        var trimmed = img.trim();
+        if (trimmed.indexOf('..') !== -1) return '';
+        if (/^((images|works)\/)?[a-zA-Z0-9._-]+\.(jpe?g|png|webp)$/i.test(trimmed)) {
+          return trimmed;
+        }
+        return '';
+      }
+
+      function utf8ToBase64(str) {
+        var bytes = new TextEncoder().encode(str);
+        var bin = '';
+        for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return btoa(bin);
+      }
+
+      function base64ToUtf8(b64) {
+        var clean = String(b64 || '').replace(/\s+/g, '');
+        var bin = atob(clean);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return new TextDecoder().decode(bytes);
+      }
+
+      function createSvgIcon(kind) {
+        var ns = 'http://www.w3.org/2000/svg';
+        var svg = document.createElementNS(ns, 'svg');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('fill', 'none');
+        svg.setAttribute('stroke', 'currentColor');
+        svg.setAttribute('stroke-width', '2.2');
+        svg.setAttribute('stroke-linecap', 'round');
+        svg.setAttribute('stroke-linejoin', 'round');
+        if (kind === 'zoom') {
+          svg.setAttribute('width', '15');
+          svg.setAttribute('height', '15');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          var c = document.createElementNS(ns, 'circle');
+          c.setAttribute('cx', '11'); c.setAttribute('cy', '11'); c.setAttribute('r', '7');
+          var l1 = document.createElementNS(ns, 'line');
+          l1.setAttribute('x1', '21'); l1.setAttribute('y1', '21'); l1.setAttribute('x2', '16.65'); l1.setAttribute('y2', '16.65');
+          var l2 = document.createElementNS(ns, 'line');
+          l2.setAttribute('x1', '11'); l2.setAttribute('y1', '8'); l2.setAttribute('x2', '11'); l2.setAttribute('y2', '14');
+          var l3 = document.createElementNS(ns, 'line');
+          l3.setAttribute('x1', '8'); l3.setAttribute('y1', '11'); l3.setAttribute('x2', '14'); l3.setAttribute('y2', '11');
+          svg.appendChild(c); svg.appendChild(l1); svg.appendChild(l2); svg.appendChild(l3);
+        }
+        return svg;
+      }
+
+      // Sync Instagram links dynamically using instagram.com + IG_HANDLE
+      var headerIgBtn = document.getElementById('headerIgBtn');
+      var contactIgLink = document.getElementById('contactIgLink');
+      if (headerIgBtn) headerIgBtn.href = IG_URL;
+      if (contactIgLink) contactIgLink.href = IG_URL;
+
+      // Mobile Hamburger Menu
+      var hamburgerBtn = document.getElementById('hamburgerBtn');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      hamburgerBtn.addEventListener('click', function () {
+        var open = mobileDrawer.classList.toggle('is-open');
+        hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileDrawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+      });
+      mobileDrawer.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          mobileDrawer.classList.remove('is-open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+          mobileDrawer.setAttribute('aria-hidden', 'true');
+        });
+      });
+
+      // =====================================================
+      // TOUCH-ZOOM IMAGE LIGHTBOX
+      // =====================================================
+      var lightboxOverlay = document.getElementById('lightboxOverlay');
+      var lightboxTitle = document.getElementById('lightboxTitle');
+      var lightboxStage = document.getElementById('lightboxStage');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lbZoomOutBtn = document.getElementById('lbZoomOutBtn');
+      var lbZoomResetBtn = document.getElementById('lbZoomResetBtn');
+      var lbZoomInBtn = document.getElementById('lbZoomInBtn');
+      var lbCloseBtn = document.getElementById('lbCloseBtn');
+
+      var lbState = {
+        open: false,
+        scale: 1,
+        tx: 0,
+        ty: 0,
+        pinching: false,
+        startDist: 0,
+        startScale: 1,
+        dragging: false,
+        dragX: 0,
+        dragY: 0,
+        startTx: 0,
+        startTy: 0,
+        lastTap: 0
+      };
+
+      function applyLbTransform() {
+        if (lbState.scale <= 1) {
+          lbState.scale = 1;
+          lbState.tx = 0;
+          lbState.ty = 0;
+        }
+        lightboxImg.style.transform =
+          'translate3d(' + lbState.tx.toFixed(1) + 'px, ' + lbState.ty.toFixed(1) + 'px, 0) scale(' + lbState.scale.toFixed(3) + ')';
+        lbZoomResetBtn.textContent = Math.round(lbState.scale * 100) + '%';
+      }
+
+      function setLbScale(nextScale) {
+        lbState.scale = Math.max(1, Math.min(3.5, nextScale));
+        applyLbTransform();
+      }
+
+      function openLightbox(imgSrc, titleText) {
+        var safeImg = safeImageSrc(imgSrc);
+        if (!safeImg) return;
+        lbState.open = true;
+        lbState.scale = 1;
+        lbState.tx = 0;
+        lbState.ty = 0;
+        lightboxTitle.textContent = safeText(titleText, 80) || 'معاينة العمل';
+        lightboxImg.src = safeImg;
+        lightboxImg.alt = lightboxTitle.textContent;
+        applyLbTransform();
+        lightboxOverlay.classList.add('is-open');
+        lightboxOverlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        lbCloseBtn.focus();
+      }
+
+      function closeLightbox() {
+        if (!lbState.open) return;
+        lbState.open = false;
+        lightboxOverlay.classList.remove('is-open');
+        lightboxOverlay.setAttribute('aria-hidden', 'true');
+        lightboxImg.removeAttribute('src');
+        document.body.style.overflow = '';
+      }
+
+      lbCloseBtn.addEventListener('click', closeLightbox);
+      lbZoomInBtn.addEventListener('click', function () { setLbScale(lbState.scale + 0.5); });
+      lbZoomOutBtn.addEventListener('click', function () { setLbScale(lbState.scale - 0.5); });
+      lbZoomResetBtn.addEventListener('click', function () { setLbScale(1); });
+
+      lightboxStage.addEventListener('click', function (e) {
+        if (e.target === lightboxStage && lbState.scale <= 1.05) {
+          closeLightbox();
+        }
+      });
+
+      lightboxStage.addEventListener('dblclick', function () {
+        setLbScale(lbState.scale > 1.2 ? 1 : 2);
+      });
+
+      lightboxStage.addEventListener('wheel', function (e) {
+        if (!lbState.open) return;
+        e.preventDefault();
+        setLbScale(lbState.scale + (e.deltaY < 0 ? 0.25 : -0.25));
+      }, { passive: false });
+
+      function touchDistance(t1, t2) {
+        var dx = t1.clientX - t2.clientX;
+        var dy = t1.clientY - t2.clientY;
+        return Math.sqrt(dx * dx + dy * dy);
+      }
+
+      lightboxStage.addEventListener('touchstart', function (e) {
+        if (!lbState.open) return;
+        if (e.touches.length === 2) {
+          lbState.pinching = true;
+          lbState.dragging = false;
+          lbState.startDist = touchDistance(e.touches[0], e.touches[1]);
+          lbState.startScale = lbState.scale;
+        } else if (e.touches.length === 1) {
+          var now = Date.now();
+          if (now - lbState.lastTap < 280) {
+            setLbScale(lbState.scale > 1.2 ? 1 : 2);
+            lbState.lastTap = 0;
+            return;
+          }
+          lbState.lastTap = now;
+          if (lbState.scale > 1) {
+            lbState.dragging = true;
+            lbState.dragX = e.touches[0].clientX;
+            lbState.dragY = e.touches[0].clientY;
+            lbState.startTx = lbState.tx;
+            lbState.startTy = lbState.ty;
+          }
+        }
+      }, { passive: true });
+
+      lightboxStage.addEventListener('touchmove', function (e) {
+        if (!lbState.open) return;
+        if (e.touches.length === 2 && lbState.pinching && lbState.startDist > 0) {
+          e.preventDefault();
+          var dist = touchDistance(e.touches[0], e.touches[1]);
+          setLbScale(lbState.startScale * (dist / lbState.startDist));
+        } else if (e.touches.length === 1 && lbState.dragging && lbState.scale > 1) {
+          e.preventDefault();
+          lbState.tx = lbState.startTx + (e.touches[0].clientX - lbState.dragX);
+          lbState.ty = lbState.startTy + (e.touches[0].clientY - lbState.dragY);
+          applyLbTransform();
+        }
+      }, { passive: false });
+
+      lightboxStage.addEventListener('touchend', function (e) {
+        if (e.touches.length < 2) lbState.pinching = false;
+        if (e.touches.length === 0) lbState.dragging = false;
+      }, { passive: true });
+
+      // =====================================================
+      // UNIFIED DATA & SECTIONS (#apps & #ads)
+      // =====================================================
+      var unifiedWorks = [];
+      var appsFilter = 'الكل';
+      var adsFilter = 'الكل';
+
+      var appsSectionEl = document.getElementById('apps');
+      var adsSectionEl = document.getElementById('ads');
+      var appsFiltersEl = document.getElementById('appsFilters');
+      var appsGridEl = document.getElementById('appsGrid');
+      var adsFiltersEl = document.getElementById('adsFilters');
+      var adsGridEl = document.getElementById('adsGrid');
+      var worksMarqueeTrack = document.getElementById('worksMarqueeTrack');
+
+      function normalizeWorkItem(item) {
+        if (!item || typeof item !== 'object') return null;
+        var img = safeImageSrc(item.img);
+        var title = safeText(item.title, 80);
+        if (!img || !title) return null;
+
+        var rawType = safeText(item.type, 30);
+        var type = ALLOWED_TYPES[rawType] ? rawType : (rawType || 'أخرى');
+
+        var rawSection = safeText(item.section, 16);
+        var section = ALLOWED_SECTIONS[rawSection]
+          ? rawSection
+          : (type === 'تصاميم' ? 'ads' : 'apps');
+
+        var rawBadge = safeText(item.badge, 30);
+        var badge = ALLOWED_BADGES[rawBadge] ? rawBadge : '';
+
+        var tagline = safeText(item.tagline, 160);
+        if (!tagline) {
+          tagline = section === 'ads'
+            ? 'تصميم إعلاني من أعمال أحمد ديجتل'
+            : (badge === 'نموذج تجريبي' ? 'نموذج تجريبي لتطبيق من أعمال أحمد ديجتل' : 'تطبيق من أعمال أحمد ديجتل');
+        }
+
+        var pills = [];
+        if (Array.isArray(item.pills)) {
+          for (var i = 0; i < item.pills.length && pills.length < 3; i++) {
+            var p = safeText(item.pills[i], 40);
+            if (p) pills.push(p);
+          }
+        }
+        if (pills.length === 0) {
+          pills = [type, section === 'apps' ? 'تطبيق جوال' : 'تصميم إعلاني'];
+          if (badge) pills.push(badge);
+        }
+
+        return {
+          id: safeText(item.id, 60),
+          section: section,
+          img: img,
+          title: title,
+          type: type,
+          badge: badge,
+          tagline: tagline,
+          pills: pills,
+          giantWord: safeText(item.giantWord, 30)
+        };
+      }
+
+      function deduplicateWorks(list) {
+        var seen = {};
+        var out = [];
+        for (var i = 0; i < list.length; i++) {
+          var w = normalizeWorkItem(list[i]);
+          if (!w) continue;
+          var key = w.img + '|' + w.title;
+          if (seen[key]) continue;
+          seen[key] = true;
+          out.push(w);
+        }
+        return out;
+      }
+
+      function renderWorksMarquee() {
+        while (worksMarqueeTrack.firstChild) {
+          worksMarqueeTrack.removeChild(worksMarqueeTrack.firstChild);
+        }
+        if (unifiedWorks.length === 0) return;
+
+        for (var g = 0; g < 2; g++) {
+          var grp = document.createElement('div');
+          grp.className = 'marquee-group';
+          for (var i = 0; i < unifiedWorks.length; i++) {
+            var sp = document.createElement('span');
+            sp.textContent = unifiedWorks[i].title;
+            var bul = document.createElement('span');
+            bul.className = 'marquee-bullet';
+            bul.textContent = '•';
+            grp.appendChild(sp);
+            grp.appendChild(bul);
+          }
+          worksMarqueeTrack.appendChild(grp);
+        }
+      }
+
+      function renderSectionFilters(items, activeCat, filtersEl, onChange) {
+        var counts = {};
+        var order = [];
+        items.forEach(function (w) {
+          var cat = w.type || 'أخرى';
+          if (!counts[cat]) {
+            counts[cat] = 0;
+            order.push(cat);
+          }
+          counts[cat]++;
+        });
+
+        var nextActive = activeCat;
+        if (nextActive !== 'الكل' && !counts[nextActive]) nextActive = 'الكل';
+
+        while (filtersEl.firstChild) filtersEl.removeChild(filtersEl.firstChild);
+
+        var chips = order.length > 1 ? ['الكل'].concat(order) : ['الكل'];
+        chips.forEach(function (cat) {
+          var count = cat === 'الكل' ? items.length : counts[cat];
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'filter-chip' + (nextActive === cat ? ' is-active' : '');
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', nextActive === cat ? 'true' : 'false');
+          btn.textContent = cat + ' (' + count + ')';
+          btn.addEventListener('click', function () { onChange(cat); });
+          filtersEl.appendChild(btn);
+        });
+
+        return nextActive;
+      }
+
+      function renderSectionGrid(items, activeCat, gridEl) {
+        var list = activeCat === 'الكل'
+          ? items
+          : items.filter(function (w) { return w.type === activeCat; });
+
+        gridEl.classList.toggle('has-multiple', list.length > 1);
+        while (gridEl.firstChild) gridEl.removeChild(gridEl.firstChild);
+
+        list.forEach(function (w, idx) {
+          var numStr = (idx + 1 < 10 ? '0' : '') + (idx + 1);
+
+          var card = document.createElement('article');
+          card.className = 'work-card';
+
+          var body = document.createElement('div');
+          body.className = 'work-card-body';
+
+          var metaTop = document.createElement('div');
+          metaTop.className = 'work-meta-top';
+
+          var numSpan = document.createElement('span');
+          numSpan.className = 'work-num';
+          numSpan.textContent = numStr;
+          metaTop.appendChild(numSpan);
+
+          var catSpan = document.createElement('span');
+          catSpan.className = 'work-cat-chip';
+          catSpan.textContent = w.type;
+          metaTop.appendChild(catSpan);
+
+          if (w.badge) {
+            var badgeSpan = document.createElement('span');
+            badgeSpan.className = w.badge === 'شغل حقيقي' ? 'work-published-badge' : 'work-badge-demo';
+            badgeSpan.textContent = w.badge;
+            metaTop.appendChild(badgeSpan);
+          }
+
+          var titleEl = document.createElement('h3');
+          titleEl.className = 'work-title';
+          titleEl.textContent = w.title;
+
+          var taglineEl = document.createElement('p');
+          taglineEl.className = 'work-tagline';
+          taglineEl.textContent = w.tagline;
+
+          body.appendChild(metaTop);
+          body.appendChild(titleEl);
+          body.appendChild(taglineEl);
+
+          if (w.pills && w.pills.length) {
+            var pillsWrap = document.createElement('div');
+            pillsWrap.className = 'work-pills';
+            w.pills.forEach(function (p) {
+              var pill = document.createElement('span');
+              pill.className = 'work-pill';
+              pill.textContent = p;
+              pillsWrap.appendChild(pill);
+            });
+            body.appendChild(pillsWrap);
+          }
+
+          var side = document.createElement('div');
+          side.className = 'work-card-side';
+
+          var zoomBtn = document.createElement('button');
+          zoomBtn.type = 'button';
+          zoomBtn.className = 'work-side-img-btn';
+          zoomBtn.setAttribute('aria-label', 'تكبير صورة ' + w.title);
+
+          var imgEl = document.createElement('img');
+          imgEl.className = 'work-side-img';
+          imgEl.src = w.img;
+          imgEl.alt = w.title;
+          imgEl.loading = 'lazy';
+
+          var hintBadge = document.createElement('span');
+          hintBadge.className = 'work-zoom-hint';
+          hintBadge.appendChild(createSvgIcon('zoom'));
+
+          zoomBtn.appendChild(imgEl);
+          zoomBtn.appendChild(hintBadge);
+          zoomBtn.addEventListener('click', function () {
+            openLightbox(w.img, w.title);
+          });
+
+          side.appendChild(zoomBtn);
+          card.appendChild(body);
+          card.appendChild(side);
+          gridEl.appendChild(card);
+        });
+      }
+
+      function renderAppsSection() {
+        var appsItems = unifiedWorks.filter(function (w) { return w.section === 'apps'; });
+        appsSectionEl.style.display = appsItems.length ? '' : 'none';
+        appsFilter = renderSectionFilters(appsItems, appsFilter, appsFiltersEl, function (cat) {
+          appsFilter = cat;
+          renderAppsSection();
+        });
+        renderSectionGrid(appsItems, appsFilter, appsGridEl);
+      }
+
+      function renderAdsSection() {
+        var adsItems = unifiedWorks.filter(function (w) { return w.section === 'ads'; });
+        adsSectionEl.style.display = adsItems.length ? '' : 'none';
+        adsFilter = renderSectionFilters(adsItems, adsFilter, adsFiltersEl, function (cat) {
+          adsFilter = cat;
+          renderAdsSection();
+        });
+        renderSectionGrid(adsItems, adsFilter, adsGridEl);
+      }
+
+      // =====================================================
+      // SECTION 3: 100VH SWIPE SHOWCASE
+      // =====================================================
+      var showcaseViewport = document.getElementById('showcaseViewport');
+      var scBgA = document.getElementById('scBgA');
+      var scBgB = document.getElementById('scBgB');
+      var scGiantWord = document.getElementById('scGiantWord');
+      var scHeroStage = document.getElementById('scHeroStage');
+      var scHeroParallax = document.getElementById('scHeroParallax');
+      var scHeroBob = document.getElementById('scHeroBob');
+      var scInfoCol = document.getElementById('scInfoCol');
+      var scTitle = document.getElementById('scTitle');
+      var scTagline = document.getElementById('scTagline');
+      var scChips = document.getElementById('scChips');
+      var scCta = document.getElementById('scCta');
+      var scDots = document.getElementById('scDots');
+      var scHint = document.getElementById('scHint');
+      var scPrevArrow = document.getElementById('scPrevArrow');
+      var scNextArrow = document.getElementById('scNextArrow');
+
+      var scCanvasBack = document.getElementById('scCanvasBack');
+      var scCanvasFront = document.getElementById('scCanvasFront');
+      var ctxBack = scCanvasBack.getContext('2d');
+      var ctxFront = scCanvasFront.getContext('2d');
+
+      var designsSection = document.getElementById('designs');
+      var slides = [];
+      var scIndex = 0;
+      var scActiveBg = 0;
+      var scTransitioning = false;
+      var scHintDismissed = false;
+      var isAdminOpen = false;
+
+      var reducedMotionQuery = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+      var prefersReducedMotion = !!(reducedMotionQuery && reducedMotionQuery.matches);
+      if (reducedMotionQuery && reducedMotionQuery.addEventListener) {
+        reducedMotionQuery.addEventListener('change', function (e) { prefersReducedMotion = e.matches; });
+      }
+
+      function shortGiantWord(title, fallbackType, customWord) {
+        if (customWord && String(customWord).trim()) return String(customWord).trim();
+        var t = String(title || '').trim();
+        var dashIdx = t.lastIndexOf('—');
+        if (dashIdx !== -1 && dashIdx + 1 < t.length) {
+          return t.slice(dashIdx + 1).trim();
+        }
+        return t || fallbackType || 'تصاميم';
+      }
+
+      function buildRuntimeWorkSlide(w) {
+        return {
+          kind: 'work',
+          name: w.title,
+          giantWord: shortGiantWord(w.title, w.type, w.giantWord),
+          tagline: w.tagline,
+          img: w.img,
+          gradient: 'linear-gradient(145deg, #161e38 0%, #0d1222 52%, #070911 100%)',
+          glow: 'rgba(201, 162, 75, 0.28)',
+          particleColors: ['#c9a24b', '#e6c87a', '#b98a2e'],
+          chips: w.pills.slice(0, 3)
+        };
+      }
+
+      function applyScBackground(gradient) {
+        if (scActiveBg === 0) {
+          scBgB.style.background = gradient;
+          scBgB.classList.add('is-active');
+          scBgA.classList.remove('is-active');
+          scActiveBg = 1;
+        } else {
+          scBgA.style.background = gradient;
+          scBgA.classList.add('is-active');
+          scBgB.classList.remove('is-active');
+          scActiveBg = 0;
+        }
+      }
+
+      var currentScSlide = null;
+      scCta.addEventListener('click', function () {
+        if (currentScSlide) {
+          openLightbox(currentScSlide.img, currentScSlide.name);
+        }
+      });
+
+      function applyScContent(slide) {
+        if (!slide) return;
+        currentScSlide = slide;
+        showcaseViewport.style.setProperty('--sc-glow', slide.glow);
+        scGiantWord.textContent = slide.giantWord;
+
+        while (scHeroBob.firstChild) scHeroBob.removeChild(scHeroBob.firstChild);
+        var zoomWrap = document.createElement('button');
+        zoomWrap.type = 'button';
+        zoomWrap.className = 'sc-work-zoom-btn';
+        zoomWrap.setAttribute('aria-label', 'تكبير صورة ' + slide.name);
+        var sImg = document.createElement('img');
+        sImg.className = 'sc-work-img';
+        sImg.src = slide.img;
+        sImg.alt = slide.name;
+        zoomWrap.appendChild(sImg);
+        zoomWrap.addEventListener('click', function () {
+          openLightbox(slide.img, slide.name);
+        });
+        scHeroBob.appendChild(zoomWrap);
+
+        scTitle.textContent = slide.name;
+        scTagline.textContent = slide.tagline;
+
+        while (scChips.firstChild) scChips.removeChild(scChips.firstChild);
+        slide.chips.forEach(function (label) {
+          var chip = document.createElement('span');
+          chip.className = 'sc-chip';
+          chip.textContent = label;
+          scChips.appendChild(chip);
+        });
+
+        scCta.textContent = 'عرض الصورة مكبّرة ⤢';
+
+        pState.colors = slide.particleColors;
+        if (prefersReducedMotion) drawScStatic();
+      }
+
+      function renderScDots() {
+        while (scDots.firstChild) scDots.removeChild(scDots.firstChild);
+        slides.forEach(function (s, idx) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'sc-dot-btn';
+          b.setAttribute('role', 'tab');
+          b.setAttribute('aria-label', s.name);
+          b.setAttribute('aria-selected', idx === scIndex ? 'true' : 'false');
+          var pip = document.createElement('span');
+          pip.className = 'sc-dot-pip';
+          b.appendChild(pip);
+          b.addEventListener('click', function () {
+            dismissScHint();
+            goToScSlide(idx);
+          });
+          scDots.appendChild(b);
+        });
+      }
+
+      function updateScDots() {
+        var btns = scDots.querySelectorAll('.sc-dot-btn');
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].setAttribute('aria-selected', i === scIndex ? 'true' : 'false');
+        }
+      }
+
+      function dismissScHint() {
+        if (scHintDismissed) return;
+        scHintDismissed = true;
+        scHint.classList.add('is-hidden');
+      }
+
+      function goToScSlide(targetIdx, explicitDir) {
+        if (isAdminOpen || lbState.open || slides.length < 2) return;
+        var total = slides.length;
+        var nextIdx = ((targetIdx % total) + total) % total;
+        if (nextIdx === scIndex || scTransitioning) return;
+
+        var dir = explicitDir || (nextIdx > scIndex ? 1 : -1);
+        scIndex = nextIdx;
+        updateScDots();
+
+        var nextSlide = slides[scIndex];
+        applyScBackground(nextSlide.gradient);
+
+        if (prefersReducedMotion) {
+          applyScContent(nextSlide);
+          return;
+        }
+
+        scTransitioning = true;
+        var exitX = dir > 0 ? '40%' : '-40%';
+        var exitRot = dir > 0 ? '10deg' : '-10deg';
+        var enterX = dir > 0 ? '-40%' : '40%';
+        var enterRot = dir > 0 ? '-10deg' : '10deg';
+
+        scHeroStage.style.transition = 'transform 0.26s cubic-bezier(0.4, 0, 1, 1), opacity 0.22s ease';
+        scHeroStage.style.transform = 'translateX(' + exitX + ') rotate(' + exitRot + ') scale(0.92)';
+        scHeroStage.style.opacity = '0';
+        scInfoCol.classList.add('is-fading');
+        scGiantWord.style.opacity = '0';
+
+        setTimeout(function () {
+          applyScContent(nextSlide);
+          scHeroStage.style.transition = 'none';
+          scHeroStage.style.transform = 'translateX(' + enterX + ') rotate(' + enterRot + ') scale(0.92)';
+          scHeroStage.style.opacity = '0';
+          void scHeroStage.offsetWidth;
+
+          scHeroStage.style.transition = 'transform 0.44s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.34s ease';
+          scHeroStage.style.transform = 'translateX(0) rotate(0deg) scale(1)';
+          scHeroStage.style.opacity = '1';
+          scInfoCol.classList.remove('is-fading');
+          scGiantWord.style.opacity = '1';
+
+          setTimeout(function () { scTransitioning = false; }, 340);
+        }, 210);
+      }
+
+      scPrevArrow.addEventListener('click', function () {
+        dismissScHint();
+        goToScSlide(scIndex - 1, -1);
+      });
+
+      scNextArrow.addEventListener('click', function () {
+        dismissScHint();
+        goToScSlide(scIndex + 1, 1);
+      });
+
+      // Touch swipe ONLY horizontal > 48px inside showcaseViewport
+      var tStartX = 0, tStartY = 0, tActive = false;
+      showcaseViewport.addEventListener('touchstart', function (e) {
+        if (isAdminOpen || lbState.open || e.touches.length !== 1) return;
+        tStartX = e.touches[0].clientX;
+        tStartY = e.touches[0].clientY;
+        tActive = true;
+      }, { passive: true });
+
+      showcaseViewport.addEventListener('touchend', function (e) {
+        if (!tActive || isAdminOpen || lbState.open) return;
+        tActive = false;
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        var dx = e.changedTouches[0].clientX - tStartX;
+        var dy = e.changedTouches[0].clientY - tStartY;
+        if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+          dismissScHint();
+          if (dx < 0) goToScSlide(scIndex + 1, 1);
+          else goToScSlide(scIndex - 1, -1);
+        }
+      }, { passive: true });
+
+      function isShowcaseInView() {
+        var r = showcaseViewport.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        return r.top < vh * 0.65 && r.bottom > vh * 0.35;
+      }
+
+      window.addEventListener('keydown', function (e) {
+        if (lbState.open) {
+          if (e.key === 'Escape') {
+            e.preventDefault();
+            closeLightbox();
+          }
+          return;
+        }
+        if (isAdminOpen) return;
+        var tag = e.target && e.target.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (!isShowcaseInView()) return;
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          dismissScHint();
+          goToScSlide(scIndex + 1, 1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          dismissScHint();
+          goToScSlide(scIndex - 1, -1);
+        }
+      });
+
+      var targetPX = 0, targetPY = 0, curPX = 0, curPY = 0;
+      showcaseViewport.addEventListener('pointermove', function (e) {
+        if (prefersReducedMotion || isAdminOpen || lbState.open || e.pointerType === 'touch') return;
+        var rect = showcaseViewport.getBoundingClientRect();
+        targetPX = ((e.clientX - rect.left) / rect.width) - 0.5;
+        targetPY = ((e.clientY - rect.top) / rect.height) - 0.5;
+      }, { passive: true });
+
+      // Floating Gold Particles on Two Canvases
+      var pState = { colors: ['#c9a24b', '#e6c87a', '#b98a2e'], particles: [], w: 0, h: 0 };
+
+      function resizeScCanvases() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var rect = showcaseViewport.getBoundingClientRect();
+        pState.w = Math.max(rect.width, 300);
+        pState.h = Math.max(rect.height, 500);
+        [scCanvasBack, scCanvasFront].forEach(function (c) {
+          c.width = Math.floor(pState.w * dpr);
+          c.height = Math.floor(pState.h * dpr);
+        });
+        ctxBack.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctxFront.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function makeParticle(layer) {
+        var front = layer === 'front';
+        return {
+          layer: layer,
+          x: Math.random() * pState.w,
+          y: Math.random() * pState.h,
+          size: (front ? 5 : 3.5) + Math.random() * 5,
+          vx: (Math.random() - 0.5) * 0.36,
+          vy: (front ? 0.34 : 0.22) + Math.random() * 0.34,
+          angle: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 0.02,
+          phase: Math.random() * Math.PI * 2,
+          phaseSpeed: 0.018 + Math.random() * 0.022,
+          alpha: (front ? 0.45 : 0.28) + Math.random() * 0.32,
+          ci: Math.floor(Math.random() * 3)
+        };
+      }
+
+      function initScParticles() {
+        var nb = pState.w < 640 ? 14 : 20;
+        var nf = pState.w < 640 ? 7 : 11;
+        pState.particles = [];
+        for (var i = 0; i < nb; i++) pState.particles.push(makeParticle('back'));
+        for (var j = 0; j < nf; j++) pState.particles.push(makeParticle('front'));
+      }
+
+      function drawGoldMote(ctx, p) {
+        var r = p.size;
+        var inn = r * 0.26;
+        var twinkle = 0.5 + 0.5 * Math.sin(p.phase * 2);
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.angle);
+        ctx.fillStyle = pState.colors[p.ci % pState.colors.length];
+        ctx.globalAlpha = p.alpha * (0.45 + twinkle * 0.55);
+        ctx.beginPath();
+        ctx.moveTo(0, -r);
+        ctx.quadraticCurveTo(inn, -inn, r, 0);
+        ctx.quadraticCurveTo(inn, inn, 0, r);
+        ctx.quadraticCurveTo(-inn, inn, -r, 0);
+        ctx.quadraticCurveTo(-inn, -inn, 0, -r);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawScStatic() {
+        ctxBack.clearRect(0, 0, pState.w, pState.h);
+        ctxFront.clearRect(0, 0, pState.w, pState.h);
+        pState.particles.forEach(function (p) {
+          drawGoldMote(p.layer === 'front' ? ctxFront : ctxBack, p);
+        });
+      }
+
+      function scTick() {
+        if (!document.hidden && !isAdminOpen && !lbState.open && !prefersReducedMotion && isShowcaseInView()) {
+          curPX += (targetPX - curPX) * 0.08;
+          curPY += (targetPY - curPY) * 0.08;
+          scHeroParallax.style.transform = 'translate3d(' + (curPX * 18).toFixed(2) + 'px, ' + (curPY * 14).toFixed(2) + 'px, 0)';
+          scGiantWord.style.transform = 'translate3d(' + (-curPX * 26).toFixed(2) + 'px, ' + (-curPY * 16).toFixed(2) + 'px, 0)';
+
+          ctxBack.clearRect(0, 0, pState.w, pState.h);
+          ctxFront.clearRect(0, 0, pState.w, pState.h);
+          for (var i = 0; i < pState.particles.length; i++) {
+            var p = pState.particles[i];
+            p.phase += p.phaseSpeed;
+            p.x += p.vx + Math.sin(p.phase) * 0.3;
+            p.y -= p.vy * 0.65;
+            p.angle += p.spin;
+            if (p.y < -20) { p.y = pState.h + 18; p.x = Math.random() * pState.w; }
+            if (p.x > pState.w + 20) p.x = -18;
+            if (p.x < -20) p.x = pState.w + 18;
+            drawGoldMote(p.layer === 'front' ? ctxFront : ctxBack, p);
+          }
+        }
+        requestAnimationFrame(scTick);
+      }
+
+      window.addEventListener('resize', function () {
+        resizeScCanvases();
+        initScParticles();
+        if (prefersReducedMotion) drawScStatic();
+      });
+
+      function mergeRuntimeWorks(runtimeList) {
+        unifiedWorks = deduplicateWorks(runtimeList || []);
+        renderAppsSection();
+        renderAdsSection();
+        renderWorksMarquee();
+
+        slides = unifiedWorks.map(buildRuntimeWorkSlide);
+        scIndex = 0;
+        if (slides.length > 0) {
+          designsSection.style.display = '';
+          renderScDots();
+          applyScBackground(slides[0].gradient);
+          applyScContent(slides[0]);
+          resizeScCanvases();
+          initScParticles();
+          if (prefersReducedMotion) drawScStatic();
+        } else {
+          designsSection.style.display = 'none';
+        }
+      }
+
+      function loadRuntimeWorks() {
+        if (window.location.protocol === 'file:') {
+          mergeRuntimeWorks(FALLBACK_WORKS);
+          return;
+        }
+        try {
+          fetch('d8f2.json?v=' + Date.now(), { cache: 'no-store' })
+            .then(function (res) {
+              if (!res.ok) throw new Error('missing');
+              return res.json();
+            })
+            .then(function (data) {
+              if (!Array.isArray(data)) throw new Error('invalid');
+              mergeRuntimeWorks(data);
+            })
+            .catch(function () {
+              mergeRuntimeWorks(FALLBACK_WORKS);
+            });
+        } catch (e) {
+          mergeRuntimeWorks(FALLBACK_WORKS);
+        }
+      }
+
+      // =====================================================
+      // HIDDEN ADMIN PANEL (IN-MEMORY TOKEN + ADD/EDIT/DELETE)
+      // =====================================================
+      var brandBtn = document.getElementById('brandBtn');
+      var adminOverlay = document.getElementById('adminOverlay');
+      var adminCloseBtn = document.getElementById('adminCloseBtn');
+      var adminAlert = document.getElementById('adminAlert');
+      var adminAuthView = document.getElementById('adminAuthView');
+      var adminPanelView = document.getElementById('adminPanelView');
+      var adminFormHeading = document.getElementById('adminFormHeading');
+      var tokenForm = document.getElementById('tokenForm');
+      var ghTokenInput = document.getElementById('ghTokenInput');
+      var verifyTokenBtn = document.getElementById('verifyTokenBtn');
+      var addWorkForm = document.getElementById('addWorkForm');
+      var workSectionSelect = document.getElementById('workSectionSelect');
+      var workImageInput = document.getElementById('workImageInput');
+      var workPreviewWrap = document.getElementById('workPreviewWrap');
+      var workPreviewImg = document.getElementById('workPreviewImg');
+      var workTitleInput = document.getElementById('workTitleInput');
+      var publishWorkBtn = document.getElementById('publishWorkBtn');
+      var cancelEditBtn = document.getElementById('cancelEditBtn');
+      var worksAdminList = document.getElementById('worksAdminList');
+      var clearTokenBtn = document.getElementById('clearTokenBtn');
+
+      var tapTimes = [];
+      brandBtn.addEventListener('click', function () {
+        var now = Date.now();
+        tapTimes.push(now);
+        tapTimes = tapTimes.filter(function (t) { return now - t <= 2500; });
+        if (tapTimes.length >= 5) {
+          tapTimes = [];
+          openAdmin();
+        }
+      });
+
+      function showAdminAlert(msg, kind) {
+        adminAlert.textContent = msg;
+        adminAlert.className = 'admin-alert is-visible admin-alert--' + (kind || 'info');
+      }
+
+      function hideAdminAlert() {
+        adminAlert.className = 'admin-alert';
+        adminAlert.textContent = '';
+      }
+
+      function ghHeaders(token, hasBody) {
+        var h = {
+          'Authorization': 'Bearer ' + token,
+          'Accept': 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28'
+        };
+        if (hasBody) h['Content-Type'] = 'application/json';
+        return h;
+      }
+
+      function resetAdminFormMode() {
+        editingIndex = -1;
+        editingOriginalItem = null;
+        addWorkForm.reset();
+        workSectionSelect.value = 'apps';
+        adminFormHeading.textContent = 'إضافة عمل جديد';
+        publishWorkBtn.textContent = 'نشر العمل';
+        cancelEditBtn.style.display = 'none';
+        workPreviewWrap.classList.remove('is-visible');
+        workPreviewImg.removeAttribute('src');
+      }
+
+      cancelEditBtn.addEventListener('click', function () {
+        resetAdminFormMode();
+        hideAdminAlert();
+      });
+
+      function openAdmin() {
+        isAdminOpen = true;
+        adminOverlay.classList.add('is-open');
+        adminOverlay.setAttribute('aria-hidden', 'false');
+        hideAdminAlert();
+        syncAdminAuthView();
+      }
+
+      function closeAdmin() {
+        isAdminOpen = false;
+        adminOverlay.classList.remove('is-open');
+        adminOverlay.setAttribute('aria-hidden', 'true');
+        resetAdminFormMode();
+        if (window.location.hash === '#admin') {
+          try { history.replaceState(null, '', window.location.pathname + window.location.search); }
+          catch (e) { window.location.hash = ''; }
+        }
+      }
+
+      adminCloseBtn.addEventListener('click', closeAdmin);
+      window.addEventListener('hashchange', function () {
+        if (window.location.hash === '#admin') openAdmin();
+        else if (isAdminOpen) closeAdmin();
+      });
+
+      function syncAdminAuthView() {
+        if (adminSessionToken) {
+          adminAuthView.style.display = 'none';
+          adminPanelView.style.display = 'block';
+          loadAdminWorksList(adminSessionToken);
+        } else {
+          adminAuthView.style.display = 'block';
+          adminPanelView.style.display = 'none';
+          ghTokenInput.value = '';
+        }
+      }
+
+      tokenForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var token = ghTokenInput.value.trim();
+        if (!token) {
+          showAdminAlert('الرجاء إدخال رمز GitHub أولاً.', 'error');
+          return;
+        }
+        verifyTokenBtn.disabled = true;
+        showAdminAlert('جاري التحقق من الرمز وصلاحيات المستودع…', 'info');
+
+        fetch(GH_API + '/user', {
+          method: 'GET',
+          headers: ghHeaders(token, false),
+          cache: 'no-store'
+        })
+          .then(function (res) {
+            if (!res.ok) throw new Error('AUTH_FAIL');
+            return fetch(GH_API + '/repos/' + GH_OWNER + '/' + GH_REPO, {
+              method: 'GET',
+              headers: ghHeaders(token, false),
+              cache: 'no-store'
+            });
+          })
+          .then(function (repoRes) {
+            if (!repoRes.ok) throw new Error('REPO_FAIL');
+            return repoRes.json();
+          })
+          .then(function (repoJson) {
+            if (!repoJson || !repoJson.permissions || repoJson.permissions.push !== true) {
+              throw new Error('NO_WRITE_PERM');
+            }
+            adminSessionToken = token;
+            ghTokenInput.value = '';
+            hideAdminAlert();
+            syncAdminAuthView();
+          })
+          .catch(function (err) {
+            adminSessionToken = '';
+            if (err && err.message === 'NO_WRITE_PERM') {
+              showAdminAlert('هذا الرمز لا يملك صلاحية التعديل على مستودع الموقع.', 'error');
+            } else {
+              showAdminAlert('فشل التحقق من الرمز. تأكد أنه رمز GitHub صحيح بصلاحية "Contents: Read and write" وغير منتهي الصلاحية.', 'error');
+            }
+          })
+          .finally(function () { verifyTokenBtn.disabled = false; });
+      });
+
+      clearTokenBtn.addEventListener('click', function () {
+        adminSessionToken = '';
+        resetAdminFormMode();
+        hideAdminAlert();
+        syncAdminAuthView();
+      });
+
+      function detectImageMagicBytes(buf) {
+        var bytes = new Uint8Array(buf);
+        if (bytes.length < 12) return false;
+        // JPEG: FF D8 FF
+        if (bytes[0] === 0xFF && bytes[1] === 0xD8 && bytes[2] === 0xFF) return true;
+        // PNG: 89 50 4E 47 0D 0A 1A 0A
+        if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4E && bytes[3] === 0x47) return true;
+        // WebP: RIFF .... WEBP
+        if (
+          bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46 &&
+          bytes[8] === 0x57 && bytes[9] === 0x45 && bytes[10] === 0x42 && bytes[11] === 0x50
+        ) return true;
+        return false;
+      }
+
+      function validateImageFile(file) {
+        return new Promise(function (resolve, reject) {
+          if (!file) { reject(new Error('NO_FILE')); return; }
+          var allowedMimes = { 'image/jpeg': true, 'image/png': true, 'image/webp': true };
+          if (!allowedMimes[file.type] || !/\.(jpe?g|png|webp)$/i.test(file.name || '')) {
+            reject(new Error('BAD_TYPE'));
+            return;
+          }
+          if (file.size <= 0 || file.size > MAX_RAW_FILE_BYTES) {
+            reject(new Error('BAD_SIZE'));
+            return;
+          }
+          var headReader = new FileReader();
+          headReader.onerror = function () { reject(new Error('READ_ERR')); };
+          headReader.onload = function (ev) {
+            if (!detectImageMagicBytes(ev.target.result)) {
+              reject(new Error('BAD_MAGIC'));
+              return;
+            }
+            resolve(file);
+          };
+          headReader.readAsArrayBuffer(file.slice(0, 16));
+        });
+      }
+
+      workImageInput.addEventListener('change', function () {
+        var file = workImageInput.files && workImageInput.files[0];
+        if (!file) {
+          if (editingIndex === -1) {
+            workPreviewWrap.classList.remove('is-visible');
+            workPreviewImg.removeAttribute('src');
+          }
+          return;
+        }
+        validateImageFile(file)
+          .then(function (validFile) {
+            var objUrl = URL.createObjectURL(validFile);
+            workPreviewImg.onload = function () { URL.revokeObjectURL(objUrl); };
+            workPreviewImg.src = objUrl;
+            workPreviewWrap.classList.add('is-visible');
+            hideAdminAlert();
+          })
+          .catch(function (err) {
+            workImageInput.value = '';
+            if (err.message === 'BAD_SIZE') {
+              showAdminAlert('حجم الصورة يتجاوز الحد المسموح (10 ميجابايت).', 'error');
+            } else {
+              showAdminAlert('صيغة الملف غير مدعومة. يرجى رفع صورة JPG أو PNG أو WebP صالحة.', 'error');
+            }
+          });
+      });
+
+      function compressImageToBase64(file) {
+        return validateImageFile(file).then(function (validFile) {
+          return new Promise(function (resolve, reject) {
+            var reader = new FileReader();
+            reader.onerror = function () { reject(new Error('READ_ERR')); };
+            reader.onload = function (ev) {
+              var img = new Image();
+              img.onerror = function () { reject(new Error('IMG_ERR')); };
+              img.onload = function () {
+                var w = img.naturalWidth || img.width;
+                var h = img.naturalHeight || img.height;
+                if (w < 100 || h < 100 || w > 8000 || h > 8000) {
+                  reject(new Error('BAD_DIMS'));
+                  return;
+                }
+                var maxDim = 1280;
+                if (w > maxDim || h > maxDim) {
+                  if (w >= h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+                  else { w = Math.round((w * maxDim) / h); h = maxDim; }
+                }
+                var canvas = document.createElement('canvas');
+                canvas.width = w;
+                canvas.height = h;
+                var ctx = canvas.getContext('2d');
+                ctx.fillStyle = '#0f1322';
+                ctx.fillRect(0, 0, w, h);
+                ctx.drawImage(img, 0, 0, w, h);
+                var b64 = canvas.toDataURL('image/jpeg', 0.82).split(',')[1] || '';
+                if ((b64.length * 3) / 4 > MAX_COMPRESSED_BYTES) {
+                  reject(new Error('TOO_HEAVY'));
+                  return;
+                }
+                resolve(b64);
+              };
+              img.src = ev.target.result;
+            };
+            reader.readAsDataURL(validFile);
+          });
+        });
+      }
+
+      function fetchWorksJsonFromGitHub(token) {
+        var url = GH_API + '/repos/' + GH_OWNER + '/' + GH_REPO + '/contents/d8f2.json?t=' + Date.now();
+        return fetch(url, { method: 'GET', headers: ghHeaders(token, false), cache: 'no-store' })
+          .then(function (res) {
+            if (res.status === 404) return { items: [], sha: null };
+            if (!res.ok) throw new Error('GH_READ_FAIL');
+            return res.json().then(function (json) {
+              var parsed = [];
+              try {
+                var c = JSON.parse(base64ToUtf8(json.content || ''));
+                if (Array.isArray(c)) parsed = c;
+              } catch (e) { parsed = []; }
+              return { items: parsed, sha: json.sha || null };
+            });
+          });
+      }
+
+      function putGitHubFile(token, path, base64Content, message, sha) {
+        var url = GH_API + '/repos/' + GH_OWNER + '/' + GH_REPO + '/contents/' + path;
+        var payload = { message: message, content: base64Content };
+        if (sha) payload.sha = sha;
+        return fetch(url, {
+          method: 'PUT',
+          headers: ghHeaders(token, true),
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          if (!res.ok) throw new Error('GH_PUT_FAIL');
+          return res.json();
+        });
+      }
+
+      function deleteGitHubFile(token, path, message, sha) {
+        var url = GH_API + '/repos/' + GH_OWNER + '/' + GH_REPO + '/contents/' + path;
+        return fetch(url, {
+          method: 'DELETE',
+          headers: ghHeaders(token, true),
+          body: JSON.stringify({ message: message, sha: sha })
+        }).then(function (res) {
+          if (!res.ok && res.status !== 404) throw new Error('GH_DEL_FAIL');
+        });
+      }
+
+      addWorkForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!adminSessionToken) { syncAdminAuthView(); return; }
+        var token = adminSessionToken;
+
+        var isEditing = editingIndex !== -1 && editingOriginalItem;
+        var file = workImageInput.files && workImageInput.files[0];
+        var section = ALLOWED_SECTIONS[workSectionSelect.value] ? workSectionSelect.value : 'apps';
+        var title = safeText(workTitleInput.value, 80);
+
+        if (!isEditing && !file) { showAdminAlert('يرجى اختيار صورة للعمل أولاً.', 'error'); return; }
+        if (!title) { showAdminAlert('يرجى كتابة عنوان العمل.', 'error'); return; }
+
+        publishWorkBtn.disabled = true;
+        var ts = Date.now();
+        var nextImgPath = isEditing ? safeImageSrc(editingOriginalItem.img) : ('work-' + ts + '.jpg');
+        var uploadPromise = Promise.resolve();
+
+        if (file) {
+          nextImgPath = 'work-' + ts + '.jpg';
+          showAdminAlert('نجهز الصورة ونتحقق منها…', 'info');
+          uploadPromise = compressImageToBase64(file).then(function (b64) {
+            showAdminAlert('نرفع الصورة إلى GitHub…', 'info');
+            return putGitHubFile(token, nextImgPath, b64, 'Upload work image ' + ts + '.jpg', null);
+          });
+        }
+
+        uploadPromise
+          .then(function () {
+            showAdminAlert('نحدث قائمة الأعمال…', 'info');
+            return fetchWorksJsonFromGitHub(token);
+          })
+          .then(function (current) {
+            var defaultType = section === 'ads' ? 'تصاميم' : 'تطبيقات';
+            var preservedType = isEditing && ALLOWED_TYPES[editingOriginalItem.type] ? editingOriginalItem.type : defaultType;
+            if (isEditing) {
+              if (section === 'ads' && preservedType !== 'تصاميم') preservedType = 'تصاميم';
+              if (section === 'apps' && preservedType === 'تصاميم') preservedType = 'تطبيقات';
+            }
+
+            var newEntry = {
+              id: (isEditing && editingOriginalItem.id) ? editingOriginalItem.id : ('work-' + ts),
+              section: section,
+              img: nextImgPath,
+              title: title,
+              type: preservedType,
+              badge: (isEditing && ALLOWED_BADGES[editingOriginalItem.badge]) ? editingOriginalItem.badge : '',
+              tagline: (isEditing && editingOriginalItem.tagline) ? safeText(editingOriginalItem.tagline, 160) : '',
+              pills: (isEditing && Array.isArray(editingOriginalItem.pills)) ? editingOriginalItem.pills : undefined,
+              giantWord: (isEditing && editingOriginalItem.giantWord) ? editingOriginalItem.giantWord : undefined
+            };
+            var updated;
+            if (isEditing) {
+              updated = current.items.slice();
+              var targetIdx = -1;
+              for (var i = 0; i < updated.length; i++) {
+                if (updated[i] && updated[i].img === editingOriginalItem.img && updated[i].title === editingOriginalItem.title) {
+                  targetIdx = i;
+                  break;
+                }
+              }
+              if (targetIdx === -1 && editingIndex >= 0 && editingIndex < updated.length) {
+                targetIdx = editingIndex;
+              }
+              if (targetIdx !== -1) updated[targetIdx] = newEntry;
+              else updated.unshift(newEntry);
+            } else {
+              updated = [newEntry].concat(current.items);
+            }
+
+            var commitMsg = (isEditing ? 'Update work: ' : 'Add work: ') + title;
+            return putGitHubFile(token, 'd8f2.json', utf8ToBase64(JSON.stringify(updated, null, 2)), commitMsg, current.sha)
+              .then(function () { return updated; });
+          })
+          .then(function (updated) {
+            showAdminAlert(isEditing ? 'تم حفظ التعديلات بنجاح! تتحدث الصفحة خلال دقيقة.' : 'تم النشر! يظهر بالموقع للكل خلال دقيقة.', 'success');
+            resetAdminFormMode();
+            renderAdminWorksItems(updated, token);
+            mergeRuntimeWorks(updated);
+          })
+          .catch(function (err) {
+            if (err && (err.message === 'BAD_TYPE' || err.message === 'BAD_MAGIC')) {
+              showAdminAlert('صيغة الملف غير مدعومة أو تالفة. ارفع صورة JPG أو PNG أو WebP صالحة.', 'error');
+            } else if (err && (err.message === 'BAD_SIZE' || err.message === 'TOO_HEAVY' || err.message === 'BAD_DIMS')) {
+              showAdminAlert('أبعاد أو حجم الصورة غير مناسب.', 'error');
+            } else {
+              showAdminAlert('تعذر الحفظ. تأكد من أن الرمز يملك صلاحية "Contents: Read and write" وغير منتهي الصلاحية.', 'error');
+            }
+          })
+          .finally(function () { publishWorkBtn.disabled = false; });
+      });
+
+      function loadAdminWorksList(token) {
+        while (worksAdminList.firstChild) worksAdminList.removeChild(worksAdminList.firstChild);
+        var loadingP = document.createElement('p');
+        loadingP.className = 'admin-desc';
+        loadingP.style.margin = '0';
+        loadingP.textContent = 'جاري تحميل الأعمال المنشورة…';
+        worksAdminList.appendChild(loadingP);
+
+        fetchWorksJsonFromGitHub(token)
+          .then(function (res) { renderAdminWorksItems(res.items, token); })
+          .catch(function () {
+            while (worksAdminList.firstChild) worksAdminList.removeChild(worksAdminList.firstChild);
+            var errP = document.createElement('p');
+            errP.className = 'admin-desc';
+            errP.style.margin = '0';
+            errP.textContent = 'تعذر قراءة قائمة الأعمال. تأكد من صلاحية الرمز ("Contents: Read and write") وعدم انتهائه.';
+            worksAdminList.appendChild(errP);
+          });
+      }
+
+      function renderAdminWorksItems(items, token) {
+        while (worksAdminList.firstChild) worksAdminList.removeChild(worksAdminList.firstChild);
+        if (!items || items.length === 0) {
+          var emptyP = document.createElement('p');
+          emptyP.className = 'admin-desc';
+          emptyP.style.margin = '0';
+          emptyP.textContent = 'لا توجد أعمال منشورة حالياً.';
+          worksAdminList.appendChild(emptyP);
+          return;
+        }
+        items.forEach(function (item, idx) {
+          var safeImg = safeImageSrc(item && item.img);
+          var card = document.createElement('div');
+          card.className = 'work-admin-item';
+          var row = document.createElement('div');
+          row.className = 'work-admin-row';
+
+          var thumb = document.createElement('img');
+          thumb.className = 'work-admin-thumb';
+          thumb.alt = safeText(item && item.title, 80);
+          if (safeImg) {
+            thumb.src = safeImg;
+            thumb.onerror = function () {
+              this.onerror = null;
+              this.src = 'https://raw.githubusercontent.com/' + GH_OWNER + '/' + GH_REPO + '/HEAD/' + safeImg;
+            };
+          }
+
+          var meta = document.createElement('div');
+          meta.className = 'work-admin-meta';
+          var mTitle = document.createElement('div');
+          mTitle.className = 'work-admin-title';
+          mTitle.textContent = safeText(item && item.title, 80);
+
+          var secLabel = (item && (item.section === 'ads' || (!item.section && item.type === 'تصاميم'))) ? 'الإعلانات' : 'التطبيقات';
+          var mType = document.createElement('div');
+          mType.className = 'work-admin-type';
+          mType.textContent = secLabel + ' · ' + safeText(item && item.type, 30) + (item && item.badge ? (' · ' + item.badge) : '');
+
+          meta.appendChild(mTitle);
+          meta.appendChild(mType);
+
+          var actions = document.createElement('div');
+          actions.className = 'work-admin-actions';
+
+          var editBtn = document.createElement('button');
+          editBtn.type = 'button';
+          editBtn.className = 'work-edit-btn';
+          editBtn.textContent = 'تعديل';
+          editBtn.addEventListener('click', function () {
+            editingIndex = idx;
+            editingOriginalItem = item;
+            workSectionSelect.value = (item.section === 'ads' || (!item.section && item.type === 'تصاميم')) ? 'ads' : 'apps';
+            workTitleInput.value = safeText(item.title, 80);
+            workImageInput.value = '';
+            if (safeImg) {
+              workPreviewImg.src = safeImg;
+              workPreviewWrap.classList.add('is-visible');
+            }
+            adminFormHeading.textContent = 'تعديل العمل: ' + safeText(item.title, 40);
+            publishWorkBtn.textContent = 'حفظ التعديلات';
+            cancelEditBtn.style.display = 'block';
+            adminOverlay.scrollTop = 0;
+          });
+
+          var delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'work-del-btn';
+          delBtn.textContent = 'حذف';
+
+          var confirmBar = document.createElement('div');
+          confirmBar.className = 'work-confirm-bar';
+          confirmBar.style.display = 'none';
+          var confirmMsg = document.createElement('span');
+          confirmMsg.textContent = 'هل أنت متأكد من حذف هذا العمل؟';
+          var confirmActions = document.createElement('div');
+          confirmActions.className = 'work-confirm-actions';
+          var yesDelBtn = document.createElement('button');
+          yesDelBtn.type = 'button';
+          yesDelBtn.className = 'btn-sm-danger';
+          yesDelBtn.textContent = 'تأكيد الحذف';
+          var cancelDelBtn = document.createElement('button');
+          cancelDelBtn.type = 'button';
+          cancelDelBtn.className = 'btn-sm-cancel';
+          cancelDelBtn.textContent = 'إلغاء';
+
+          confirmActions.appendChild(yesDelBtn);
+          confirmActions.appendChild(cancelDelBtn);
+          confirmBar.appendChild(confirmMsg);
+          confirmBar.appendChild(confirmActions);
+
+          delBtn.addEventListener('click', function () { confirmBar.style.display = 'flex'; });
+          cancelDelBtn.addEventListener('click', function () { confirmBar.style.display = 'none'; });
+          yesDelBtn.addEventListener('click', function () {
+            yesDelBtn.disabled = true;
+            yesDelBtn.textContent = 'جاري الحذف…';
+            deletePublishedWork(token, item, idx);
+          });
+
+          actions.appendChild(editBtn);
+          actions.appendChild(delBtn);
+
+          row.appendChild(thumb);
+          row.appendChild(meta);
+          row.appendChild(actions);
+          card.appendChild(row);
+          card.appendChild(confirmBar);
+          worksAdminList.appendChild(card);
+        });
+      }
+
+      function deletePublishedWork(token, item, idx) {
+        var safeImg = safeImageSrc(item && item.img);
+        showAdminAlert('جاري حذف العمل…', 'info');
+        var imgDelPromise = Promise.resolve();
+        if (safeImg) {
+          imgDelPromise = fetch(GH_API + '/repos/' + GH_OWNER + '/' + GH_REPO + '/contents/' + safeImg + '?t=' + Date.now(), {
+            method: 'GET',
+            headers: ghHeaders(token, false),
+            cache: 'no-store'
+          })
+            .then(function (res) {
+              if (res.status === 404) return null;
+              if (!res.ok) throw new Error('GH_IMG_GET');
+              return res.json();
+            })
+            .then(function (imgJson) {
+              if (imgJson && imgJson.sha) {
+                return deleteGitHubFile(token, safeImg, 'Delete work image ' + safeImg, imgJson.sha);
+              }
+            });
+        }
+
+        imgDelPromise
+          .then(function () { return fetchWorksJsonFromGitHub(token); })
+          .then(function (current) {
+            var nextItems = current.items.filter(function (x, i) {
+              if (x && x.img && safeImg) return !(x.img === safeImg && x.title === item.title);
+              return i !== idx;
+            });
+            return putGitHubFile(token, 'd8f2.json', utf8ToBase64(JSON.stringify(nextItems, null, 2)), 'Remove work: ' + safeText(item && item.title, 40), current.sha)
+              .then(function () { return nextItems; });
+          })
+          .then(function (nextItems) {
+            showAdminAlert('تم الحذف بنجاح! يتحدث الموقع خلال دقيقة.', 'success');
+            if (editingIndex === idx) resetAdminFormMode();
+            renderAdminWorksItems(nextItems, token);
+            mergeRuntimeWorks(nextItems);
+          })
+          .catch(function () {
+            showAdminAlert('تعذر الحذف. تأكد من أن الرمز يملك صلاحية "Contents: Read and write" وغير منتهي الصلاحية.', 'error');
+            loadAdminWorksList(token);
+          });
+      }
+
+      // Initialize Everything
+      scBgA.style.background = 'linear-gradient(145deg, #161e38 0%, #0d1222 52%, #070911 100%)';
+      scBgA.classList.add('is-active');
+      resizeScCanvases();
+      initScParticles();
+      if (prefersReducedMotion) drawScStatic();
+      else requestAnimationFrame(scTick);
+
+      loadRuntimeWorks();
+      if (window.location.hash === '#admin') openAdmin();
+    })();
+  </script>
+</body>
+</html>
