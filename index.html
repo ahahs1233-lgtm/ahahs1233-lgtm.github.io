@@ -3746,4 +3746,25 @@
     })();
   </script>
 </body>
-</html>
+</html> <script>
+(function(){
+var L={'تطبيق كوزمتك خالد المهندس':'https://kosmetik-khaled.lovable.app','تطبيق أثر لمحلات الملابس':'https://ahmed-digital-clothing.netlify.app'};
+function add(){
+document.querySelectorAll('.work-card').forEach(function(c){
+var t=c.querySelector('.work-title');
+if(!t||c.querySelector('.open-app-btn'))return;
+var u=L[t.textContent.trim()];
+if(!u)return;
+var a=document.createElement('a');
+a.className='open-app-btn';
+a.href=u;a.target='_blank';a.rel='noopener';
+a.textContent='افتح التطبيق ←';
+a.style.cssText='display:inline-block;margin-top:16px;background:#c9a24b;color:#111;text-decoration:none;padding:13px 28px;border-radius:999px;font-weight:bold;font-size:16px';
+var b=c.querySelector('.work-card-body');
+if(b)b.appendChild(a);
+});
+}
+add();
+new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
