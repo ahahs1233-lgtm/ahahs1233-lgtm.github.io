@@ -3949,3 +3949,35 @@ add();
 new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<script>
+(function () {
+  var grid = document.getElementById('appsGrid');
+  if (!grid) return;
+  function addDiyarLink() {
+    grid.querySelectorAll('.work-card').forEach(function (card) {
+      var title = card.querySelector('.work-title');
+      var body = card.querySelector('.work-card-body');
+      if (!title || !body || title.textContent.trim() !== 'ديار | متجر أدوات منزلية' || body.querySelector('.open-app-btn')) return;
+      var tagline = body.querySelector('.work-tagline');
+      if (tagline) tagline.textContent = 'تصفّح الأدوات المنزلية والديكور بواجهة عربية.';
+      var meta = body.querySelector('.work-meta-top');
+      if (meta && !meta.querySelector('.work-badge-demo')) {
+        var badge = document.createElement('span');
+        badge.className = 'work-badge-demo';
+        badge.textContent = 'نموذج تجريبي';
+        meta.appendChild(badge);
+      }
+      var link = document.createElement('a');
+      link.className = 'open-app-btn';
+      link.href = 'https://ahmed-digital-homewares.netlify.app/';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = 'افتح التطبيق ←';
+      link.style.cssText = 'display:inline-block;margin-top:16px;background:#c9a24b;color:#111;text-decoration:none;padding:13px 28px;border-radius:999px;font-weight:bold;font-size:16px';
+      body.appendChild(link);
+    });
+  }
+  addDiyarLink();
+  new MutationObserver(addDiyarLink).observe(grid, {childList: true, subtree: true});
+})();
+</script>
