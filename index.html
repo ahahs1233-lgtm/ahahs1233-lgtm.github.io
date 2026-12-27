@@ -1944,7 +1944,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
   <main>
     <!-- SECTION 1 — HERO -->
     <section id="home" class="hero-section">
-      <div class="scene-wrap"><div id="ad-scene" class="scene cast-hero" aria-label="الشخصيات الأربعة"><div class="cast-hero-row"><img class="cast-hero-fig" src="abu.png" alt="أبو شهم كامل من الراس للقدم" width="254" height="797"><img class="cast-hero-fig" src="umm.png" alt="أم شهم كاملة من الراس للقدم" width="238" height="802"><img class="cast-hero-fig" src="ajaj.png" alt="عجاج كامل من الراس للقدم" width="258" height="809"><img class="cast-hero-fig" src="sharar.png" alt="شرار كامل من الراس للقدم" width="358" height="820"></div><button id="ad-motion" class="motion-toggle" type="button" aria-pressed="false" aria-label="إيقاف الحركة" hidden><span aria-hidden="true">⏸</span></button></div></div>
+      <div class="scene-wrap"><div id="ad-scene" class="scene cast-hero" aria-label="الشخصيات الأربعة"><div class="cast-hero-row"><img class="cast-hero-fig" src="abu.png" alt="أبو شهم كامل من الراس للقدم" width="254" height="797"><img class="cast-hero-fig" src="umm.png" alt="أم شهم كاملة من الراس للقدم" width="238" height="802"><img class="cast-hero-fig" src="ajaj.png" alt="عجاج كامل من الراس للقدم" width="258" height="809"><img class="cast-hero-fig" src="sharar.png" alt="شرار كامل من الراس للقدم" width="358" height="820"></div><button id="ad-motion" class="motion-toggle" type="button" aria-pressed="false" aria-label="إيقاف الحركة" hidden><span aria-hidden="true">⏸</span></button><div class="ad-bubble" id="adBubble">أهلاً بيك<small>أبو شهم — أهلاً وسهلاً بموقعنا</small></div></div></div>
       <div class="container hero-inner">
         <span class="ad-eyebrow">تصميم وتطوير للمحلات والمشاريع</span>
         <h1 class="hero-headline">
@@ -2162,6 +2162,12 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
           <div class="contact-btns">
             <a class="btn btn-gold" href="https://wa.me/9647746749901" target="_blank" rel="noopener noreferrer">واتساب</a>
             <a class="btn btn-gold-outline" href="tel:+9647746749901">اتصل بينا</a>
+          </div>
+          <div class="ad-peek" aria-label="الشخصيات الأربعة">
+            <img src="abu.png" alt="أبو شهم" width="254" height="797">
+            <img src="umm.png" alt="أم شهم" width="238" height="802">
+            <img src="ajaj.png" alt="عجاج" width="258" height="809">
+            <img src="sharar.png" alt="شرار" width="358" height="820">
           </div>
           <div>
             <a id="contactIgLink" class="contact-ig" href="https://instagram.com/ahmed.digital.iq" target="_blank" rel="noopener noreferrer" aria-label="حساب إنستغرام ahmed.digital.iq">
@@ -4394,5 +4400,49 @@ new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
   display();
 })();
 </script>
+
+  <div class="ad-dock" id="adDock" aria-hidden="true">
+    <div class="avs">
+      <img src="abu.png" alt=""><img src="umm.png" alt=""><img src="ajaj.png" alt=""><img src="sharar.png" alt="">
+    </div>
+    <div class="line" id="adDockLine"><b>أبو شهم:</b> تفضّل، شوف شغلنا</div>
+  </div>
+  <script>
+  (function () {
+    var dock = document.getElementById('adDock');
+    var line = document.getElementById('adDockLine');
+    if (!dock || !line) return;
+    var map = {
+      home:    ['أبو شهم', 'أهلاً بيك، هذي واجهة الموقع'],
+      apps:    ['أم شهم', 'هنا تشوف التطبيقات اللي سويتها'],
+      designs: ['عجاج', 'هذا المعرض، اسحب بيه وشوف الشغل'],
+      process: ['شرار', 'وهاي طريقة شغلنا خطوة خطوة'],
+      about:   ['شرار', 'تعرّف علينا أكثر'],
+      contact: ['أم شهم', 'كلمنا، ننطيك فكرة تليق بشغلك']
+    };
+    var ids = ['home', 'apps', 'designs', 'process', 'about', 'contact'];
+    var current = '';
+    function setLine(id) {
+      var v = map[id];
+      if (!v || current === id) return;
+      current = id;
+      line.innerHTML = '<b>' + v[0] + ':</b> ' + v[1];
+    }
+    function onScroll() {
+      var y = window.scrollY || window.pageYOffset;
+      dock.classList.toggle('on', y > 220);
+      var best = null, bestTop = -1e9;
+      ids.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        var top = el.getBoundingClientRect().top;
+        if (top <= 180 && top > bestTop) { bestTop = top; best = id; }
+      });
+      if (best) setLine(best);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+  </script>
 </body>
 </html>
