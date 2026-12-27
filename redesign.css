@@ -860,3 +860,21 @@ html[data-ad-theme='light'] .ad-peek img{ filter: drop-shadow(0 8px 12px rgba(12
 html[data-ad-theme='light'] .sc-hint{ color: #7c5a26 !important; }
 html[data-ad-theme='light'] .sc-dot-pip{ background: rgba(160, 110, 26, .38) !important; }
 html[data-ad-theme='light'] .sc-dot-btn[aria-selected="true"] .sc-dot-pip{ background: #a06a12 !important; }
+
+
+/* ---------- أطوال الشخصيات مثل النسخة المعتمدة (أبو شهم وأم شهم وأجاج وشرار) ---------- */
+.cast-hero-fig{ flex: 0 0 auto !important; width: auto !important; max-height: none !important; }
+.cast-hero-fig[src*="abu"]{ height: 264px !important; }
+.cast-hero-fig[src*="umm"]{ height: 256px !important; }
+.cast-hero-fig[src*="ajaj"]{ height: 266px !important; }
+.cast-hero-fig[src*="sharar"]{ height: 270px !important; }
+
+.ad-peek img{ flex: 0 0 auto !important; width: auto !important; max-height: none !important; }
+.ad-peek img[src*="abu"]{ height: 191px !important; }
+.ad-peek img[src*="umm"]{ height: 186px !important; }
+.ad-peek img[src*="ajaj"]{ height: 192px !important; }
+.ad-peek img[src*="sharar"]{ height: 196px !important; }
+
+.ad-dock .avs img{ height: 37px !important; }
+.ad-dock .avs img[src*="umm"]{ height: 36px !important; }
+.ad-dock .avs img[src*="sharar"]{ height: 38px !important; }
