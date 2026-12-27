@@ -299,7 +299,7 @@ html:not([data-ad-theme='light']) body .designs-intro {
 
 html:not([data-ad-theme='light']) body .sc-bg,
 html:not([data-ad-theme='light']) body .sc-canvas {
-    background: linear-gradient(145deg, #2a1c11, #17110c 55%, #100b07) !important;
+    background: transparent !important;
 }
 
 html:not([data-ad-theme='light']) body .ad-quick,
@@ -763,5 +763,100 @@ html[data-ad-theme='light'] .cast-hero-row{
 html[data-ad-theme='light'] .cast-hero-fig{ filter: drop-shadow(0 10px 14px rgba(120, 80, 30, .3)); }
 
 /* هوامش صف الشخصيات: الأقدام كاملة داخل البطاقة */
-.cast-hero-row{ padding: 16px 10px 12px !important; }
+.cast-hero-row{ padding: 16px 10px 76px !important; }
 .cast-hero-fig{ max-height: 300px !important; }
+
+
+/* ---------- إضاءة أوضح لصورة الشخصيات في الواجهة ---------- */
+.cast-hero-row{
+    background:
+        radial-gradient(90% 70% at 50% 18%, #6b4a2a 0%, #4a3320 45%, #2b1e13 100%) !important;
+}
+.cast-hero-row::before{
+    content: "";
+    position: absolute; inset: 0;
+    background: radial-gradient(60% 45% at 50% 30%, rgba(255, 226, 180, .22), rgba(255, 226, 180, 0) 70%);
+    pointer-events: none;
+}
+html[data-ad-theme='light'] .cast-hero-row{
+    background: radial-gradient(90% 70% at 50% 18%, #fff6e6 0%, #f7e7cd 50%, #efd9b8 100%) !important;
+}
+.cast-hero{
+    position: relative;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+}
+
+/* ---------- فقاعة الترحيب (أبو شهم) ---------- */
+.ad-bubble{
+    position: absolute; inset-inline-start: 14px; bottom: 10px; z-index: 6;
+    max-width: 240px;
+    background: linear-gradient(180deg, #fffdf7, #f3e3cb);
+    color: #2a1c0d;
+    border-radius: 16px 16px 16px 4px;
+    padding: 9px 12px;
+    font: 700 12px/1.55 'Cairo', Tahoma, sans-serif;
+    box-shadow: 0 14px 30px rgba(10, 6, 2, .45);
+    opacity: 0; transform: translateY(8px) scale(.96);
+    animation: adPop .5s cubic-bezier(.2,.9,.3,1) .35s forwards;
+}
+.ad-bubble small{ display: block; font: 600 9.5px 'Cairo', Tahoma, sans-serif; color: #8a6a3c; margin-top: 3px; }
+@keyframes adPop{ to{ opacity: 1; transform: none; } }
+
+/* ---------- شريط الشخصيات أسفل الشاشة ---------- */
+.ad-dock{
+    position: fixed; z-index: 70; inset-inline: 14px; bottom: 12px; height: 56px;
+    border-radius: 28px; display: flex; align-items: center; gap: 9px; padding: 0 12px;
+    background: rgba(24, 16, 10, .92);
+    backdrop-filter: blur(16px) saturate(1.2);
+    border: 1px solid rgba(232, 180, 90, .3);
+    box-shadow: 0 14px 34px rgba(6, 3, 1, .55);
+    transform: translateY(110px); opacity: 0;
+    transition: transform .45s cubic-bezier(.2,.9,.3,1), opacity .35s ease;
+    pointer-events: none;
+}
+.ad-dock.on{ transform: none; opacity: 1; }
+.ad-dock .avs{ display: flex; flex: none; }
+.ad-dock .avs img{ height: 40px; width: auto; margin-inline-start: -8px; filter: drop-shadow(0 4px 6px rgba(0,0,0,.5)); }
+.ad-dock .avs img:first-child{ margin-inline-start: 0; }
+.ad-dock .line{ font: 700 11.5px/1.45 'Cairo', Tahoma, sans-serif; color: #f2e4d1; flex: 1; }
+.ad-dock .line b{ color: #f3c882; font-weight: 800; }
+html[data-ad-theme='light'] .ad-dock{
+    background: rgba(255, 250, 241, .97);
+    border-color: rgba(160, 110, 30, .24);
+    box-shadow: 0 14px 30px rgba(90, 60, 20, .18);
+}
+html[data-ad-theme='light'] .ad-dock .line{ color: #3a2510; }
+html[data-ad-theme='light'] .ad-dock .line b{ color: #a06a12; }
+
+/* ---------- الصورة الجماعية بآخر الموقع ---------- */
+.ad-peek{
+    display: flex !important; align-items: flex-end; justify-content: center;
+    gap: 4px; margin-top: 22px; padding: 14px 10px 0;
+    border-radius: 22px;
+    background: radial-gradient(90% 70% at 50% 20%, #4a3320 0%, #2b1e13 60%, #1a120b 100%);
+    border: 1px solid rgba(232, 180, 90, .24);
+}
+html[data-ad-theme='light'] .ad-peek{
+    background: radial-gradient(90% 70% at 50% 20%, #fff6e6 0%, #f2e0c4 60%, #e9d3b2 100%);
+    border-color: rgba(176, 126, 46, .26);
+}
+.ad-peek img{
+    flex: 1 1 0; min-width: 0; height: auto; max-height: 230px; width: auto;
+    object-fit: contain; display: block;
+    filter: drop-shadow(0 10px 16px rgba(0,0,0,.45));
+}
+html[data-ad-theme='light'] .ad-peek img{ filter: drop-shadow(0 8px 12px rgba(120,80,30,.28)); }
+
+
+/* مساحة تحت الصفحة حتى ما يغطي شريط الشخصيات الفوتر */
+.page-footer{ padding-bottom: 96px !important; }
+
+
+/* ما نخلي شريط الشخصيات يغطي نقاط المعرض */
+.sc-shell{ padding-bottom: 124px !important; }
+html[data-ad-theme='light'] .sc-hint{ color: #7c5a26 !important; }
+html[data-ad-theme='light'] .sc-dot-pip{ background: rgba(160, 110, 26, .38) !important; }
+html[data-ad-theme='light'] .sc-dot-btn[aria-selected="true"] .sc-dot-pip{ background: #a06a12 !important; }
