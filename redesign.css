@@ -763,7 +763,7 @@ html[data-ad-theme='light'] .cast-hero-row{
 html[data-ad-theme='light'] .cast-hero-fig{ filter: drop-shadow(0 10px 14px rgba(120, 80, 30, .3)); }
 
 /* هوامش صف الشخصيات: الأقدام كاملة داخل البطاقة */
-.cast-hero-row{ padding: 16px 10px 76px !important; }
+.cast-hero-row{ padding: 16px 4px 76px !important; }
 .cast-hero-fig{ max-height: 300px !important; }
 
 
@@ -863,17 +863,17 @@ html[data-ad-theme='light'] .sc-dot-btn[aria-selected="true"] .sc-dot-pip{ backg
 
 
 /* ---------- أطوال الشخصيات مثل النسخة المعتمدة (أبو شهم وأم شهم وأجاج وشرار) ---------- */
-.cast-hero-fig{ flex: 0 0 auto !important; width: auto !important; max-height: none !important; }
-.cast-hero-fig[src*="abu"]{ height: 268px !important; }
-.cast-hero-fig[src*="umm"]{ height: 246px !important; }
-.cast-hero-fig[src*="ajaj"]{ height: 266px !important; }
-.cast-hero-fig[src*="sharar"]{ height: 270px !important; }
+.cast-hero-fig{ flex: 0 0 auto !important; height: auto !important; width: auto; max-height: none !important; }
+.cast-hero-fig[src*="abu"]{ width: 21.8% !important; }
+.cast-hero-fig[src*="umm"]{ width: 18.6% !important; }
+.cast-hero-fig[src*="ajaj"]{ width: 21.6% !important; }
+.cast-hero-fig[src*="sharar"]{ width: 30.0% !important; }
 
-.ad-peek img{ flex: 0 0 auto !important; width: auto !important; max-height: none !important; }
-.ad-peek img[src*="abu"]{ height: 194px !important; }
-.ad-peek img[src*="umm"]{ height: 178px !important; }
-.ad-peek img[src*="ajaj"]{ height: 192px !important; }
-.ad-peek img[src*="sharar"]{ height: 196px !important; }
+.ad-peek img{ flex: 0 0 auto !important; height: auto !important; max-height: none !important; }
+.ad-peek img[src*="abu"]{ width: 19.4% !important; }
+.ad-peek img[src*="umm"]{ width: 16.5% !important; }
+.ad-peek img[src*="ajaj"]{ width: 19.2% !important; }
+.ad-peek img[src*="sharar"]{ width: 26.9% !important; }
 
 .ad-dock .avs img{ height: 38px !important; }
 .ad-dock .avs img[src*="umm"]{ height: 35px !important; }
