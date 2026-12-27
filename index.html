@@ -1857,6 +1857,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
 [lang='en'] body .floating-wa{left:auto;right:max(20px,env(safe-area-inset-right))}
 [lang='en'] .ad-cats .ad-active>span,[lang='en'] .ad-square>span{display:inline-block;transform:scaleX(-1)}
 </style>
+<link rel="stylesheet" href="assets/redesign.css">
 </head>
 <body>
   <!-- Subtle Floating Gold Dots -->
@@ -1872,7 +1873,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
   <header class="site-header">
     <div class="container header-inner">
       <button id="brandBtn" class="brand-lockup" type="button" aria-label="أحمد ديجتل">
-        <span class="brand-mark" aria-hidden="true">AD</span>
+        <img class="brand-mark" src="assets/brand-selfie.jpg" alt="أحمد ديجتل" width="34" height="34">
         <span class="brand-text">
           <span class="brand-name-ar">أحمد ديجتل</span>
           <span class="brand-name-en">AHMED DIGITAL</span>
@@ -1956,6 +1957,23 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
         <div class="hero-ctas">
           <a class="btn btn-gold ad-press" href="#work">استكشف أعمالي <span aria-hidden="true">↓</span></a>
           <a class="ad-micro" href="https://wa.me/9647746749901" target="_blank" rel="noopener noreferrer">تواصل وياي ↖</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1B — الشخصيات -->
+    <section id="cast" class="cast-section">
+      <div class="container">
+        <div class="cast-head">
+          <div class="cast-eyebrow">شخصيات المسلسل</div>
+          <h2>أربعة أصدقاء داخل الموقع</h2>
+          <p>كل واحد له دور يوصلّك للقسم اللي تريده.</p>
+        </div>
+        <div class="cast-grid">
+          <div class="cast-card"><img src="assets/abu.png" alt="أبو شهم كامل من الراس للقدم"><b>أبو شهم</b><span>يستقبلك من أول الموقع</span></div>
+          <div class="cast-card"><img src="assets/umm.png" alt="أم شهم كاملة من الراس للقدم"><b>أم شهم</b><span>تفرجيك الأعمال</span></div>
+          <div class="cast-card"><img src="assets/ajaj.png" alt="عجاج كامل من الراس للقدم"><b>عجاج</b><span>يشرح شلون نشتغل</span></div>
+          <div class="cast-card"><img src="assets/sharar.png" alt="شراز كامل من الراس للقدم"><b>شراز</b><span>يدلّك على التواصل</span></div>
         </div>
       </div>
     </section>
@@ -4346,7 +4364,7 @@ new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
   const hasOwn = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
   const tidy = (text) => text.trim().replace(/\s+/g, ' ');
   let lang = html.lang === 'en' ? 'en' : 'ar';
-  let theme = html.dataset.adTheme === 'dark' ? 'dark' : 'light';
+  let theme = html.dataset.adTheme === 'light' ? 'light' : 'dark';
 
   function translate(text) {
     if (hasOwn(english, text)) return english[text];
