@@ -852,7 +852,7 @@ html[data-ad-theme='light'] .ad-peek img{ filter: drop-shadow(0 8px 12px rgba(12
 
 
 /* مساحة تحت الصفحة حتى ما يغطي شريط الشخصيات الفوتر */
-.page-footer{ padding-bottom: 96px !important; }
+.page-footer{ padding-bottom: 152px !important; }
 
 
 /* ما نخلي شريط الشخصيات يغطي نقاط المعرض */
