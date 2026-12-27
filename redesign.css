@@ -584,3 +584,155 @@ html[data-ad-theme='light'] #ad-scene{
     background: linear-gradient(160deg, #f7ead6 0%, #efdcc0 100%) !important;
     border-color: rgba(176, 126, 46, .28) !important;
 }
+
+/* ---------- إصلاح الوضع الفاتح: نصوص متدرجة ظهرت كمستطيلات + حجم بطاقات الشخصيات ---------- */
+html[data-ad-theme='light'] .brand-name-ar,
+html[data-ad-theme='light'] .hero-line-2,
+html[data-ad-theme='light'] .hero-headline span:last-child{
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    -webkit-text-fill-color: #8a5209 !important;
+    color: #8a5209 !important;
+}
+html[data-ad-theme='light'] .cast-card img{
+    display: block !important;
+    height: 190px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    margin-inline: auto !important;
+}
+html[data-ad-theme='light'] .cast-card{
+    background: #fffaf1 !important;
+    border: 1px solid rgba(160, 110, 30, .22) !important;
+    padding: 18px 14px !important;
+}
+html[data-ad-theme='light'] .cast-grid{ gap: 12px !important; }
+
+/* ---------- شخصيات المسلسل الأربعة في الهيرو (صورة واحدة ثابتة) ---------- */
+html:not([data-ad-theme='light']) .scene-wrap{ padding: 0 14px; }
+html:not([data-ad-theme='light']) .cast-hero{
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(232, 180, 90, .3);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, .5), inset 0 0 0 1px rgba(255, 226, 176, .08);
+    background: #1a120b;
+}
+html:not([data-ad-theme='light']) .cast-hero::after{
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(16, 11, 7, 0) 55%, rgba(16, 11, 7, .55) 100%);
+    pointer-events: none;
+}
+.cast-hero-img{ display: block; width: 100%; height: auto; }
+html[data-ad-theme='light'] .scene-wrap{ padding: 0 14px; }
+html[data-ad-theme='light'] .cast-hero{
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(176, 126, 46, .32);
+    box-shadow: 0 16px 34px rgba(90, 60, 20, .22);
+    background: #fffaf1;
+}
+
+/* إخفاء زر الإيقاف القديم بعد استبدال الكاروسيل بصورة ثابتة */
+.motion-toggle[hidden],
+#ad-motion[hidden]{ display: none !important; visibility: hidden !important; }
+
+/* شبكة الشخصيات تعمل في الوضعين */
+.cast-grid{
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+}
+html[data-ad-theme='light'] .cast-card img{ height: 200px !important; }
+html[data-ad-theme='light'] body .header-actions a,
+html[data-ad-theme='light'] body .hamburger-btn{
+    background: rgba(42, 26, 8, .05) !important;
+    border: 1px solid rgba(42, 26, 8, .16) !important;
+    color: #3a2510 !important;
+}
+html[data-ad-theme='light'] body .ad-pref,
+html[data-ad-theme='light'] body .ad-pref button{
+    background: rgba(255, 255, 255, .8) !important;
+    border-color: rgba(176, 126, 46, .3) !important;
+    color: #4a3418 !important;
+}
+
+/* ---------- الوضع الفاتح: إكمال الأزرق المتبقي ---------- */
+html[data-ad-theme='light'] img.brand-mark{
+    border-color: rgba(176, 126, 46, .75) !important;
+    box-shadow: 0 6px 14px rgba(160, 110, 30, .22) !important;
+}
+html[data-ad-theme='light'] nav.ad-cats a{
+    background: rgba(201, 144, 47, .1) !important;
+    border: 1px solid rgba(176, 126, 46, .28) !important;
+    color: #5b4222 !important;
+}
+html[data-ad-theme='light'] nav.ad-cats a.ad-active{
+    background: linear-gradient(180deg, #f3c67c, #d0952f) !important;
+    border-color: #b8822a !important;
+    color: #1a1109 !important;
+}
+html[data-ad-theme='light'] .ad-pill{
+    background: rgba(201, 144, 47, .14) !important;
+    border: 1px solid rgba(176, 126, 46, .3) !important;
+    color: #5b4222 !important;
+}
+html[data-ad-theme='light'] nav.ad-app-nav a{
+    background: rgba(201, 144, 47, .1) !important;
+    border: 1px solid rgba(176, 126, 46, .3) !important;
+    color: #5b4222 !important;
+}
+html[data-ad-theme='light'] nav.ad-app-nav a.ad-active,
+html[data-ad-theme='light'] nav.ad-app-nav a[aria-selected='true'],
+html[data-ad-theme='light'] nav.ad-app-nav a.is-active{
+    background: linear-gradient(180deg, #f3c67c, #d0952f) !important;
+    border-color: #b8822a !important;
+    color: #1a1109 !important;
+}
+html[data-ad-theme='light'] nav.ad-app-foot{
+    border-top-color: rgba(176, 126, 46, .22) !important;
+}
+html[data-ad-theme='light'] .skill-chip{
+    background: rgba(201, 144, 47, .1) !important;
+    border: 1px solid rgba(176, 126, 46, .28) !important;
+    color: #5b4222 !important;
+}
+/* عناوين بطاقات الشخصيات في سطرين */
+.cast-card b{ display: block !important; margin-bottom: 4px; }
+.cast-card span{ display: block !important; }
+
+/* خلفيات الأقسام في الوضع الفاتح: كريمي دافئ بدل الأزرق الباهت */
+html[data-ad-theme='light'] body main section.section-block,
+html[data-ad-theme='light'] body main .designs-wrapper,
+html[data-ad-theme='light'] body main .ad-feature,
+html[data-ad-theme='light'] body main #designs,
+html[data-ad-theme='light'] body main #apps,
+html[data-ad-theme='light'] body main #ads,
+html[data-ad-theme='light'] body main #work,
+html[data-ad-theme='light'] body main #about,
+html[data-ad-theme='light'] body main #process,
+html[data-ad-theme='light'] body main #contact{
+    background: #fdf8f0 !important;
+}
+html[data-ad-theme='light'] body main .work-card,
+html[data-ad-theme='light'] body main .ad-square,
+html[data-ad-theme='light'] body main .process-card,
+html[data-ad-theme='light'] body main .about-card,
+html[data-ad-theme='light'] body main .contact-card,
+html[data-ad-theme='light'] body main .sc-shell{
+    background: #fffaf1 !important;
+    border-color: rgba(176, 126, 46, .2) !important;
+}
+html[data-ad-theme='light'] body .page-footer,
+html[data-ad-theme='light'] body footer{
+    background: #f6ecdd !important;
+    border-top-color: rgba(176, 126, 46, .2) !important;
+}
+
+html[data-ad-theme='light'] body main .designs-intro{
+    background: #fdf8f0 !important;
+}
