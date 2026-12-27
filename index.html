@@ -4428,9 +4428,15 @@ new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
       current = id;
       line.innerHTML = '<b>' + v[0] + ':</b> ' + v[1];
     }
+    var wa = document.querySelector('.floating-wa');
     function onScroll() {
       var y = window.scrollY || window.pageYOffset;
-      dock.classList.toggle('on', y > 220);
+      var up = y > 220;
+      dock.classList.toggle('on', up);
+      if (wa) {
+        wa.style.bottom = up ? '84px' : '';
+        wa.style.zIndex = up ? '80' : '';
+      }
       var best = null, bestTop = -1e9;
       ids.forEach(function (id) {
         var el = document.getElementById(id);
