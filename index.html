@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>أحمد ديجتل — تصميم تطبيقات ومواقع للمحلات</title>
   <meta name="description" content="أحمد ديجتل — تصميم وتطوير تطبيقات الجوال والمواقع الإلكترونية للمحلات والمشاريع في العراق، من أول الفكرة إلى التسليم. اطلب مشروعك الآن.">
   <meta name="robots" content="index,follow">
@@ -2016,6 +2018,19 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
         return maxLen && s.length > maxLen ? s.slice(0, maxLen) : s;
       }
 
+      function safeLink(raw) {
+        var value = safeText(raw, 300);
+        if (!value || /\s/.test(value)) return '';
+        try {
+          var url = new URL(value);
+          if (url.protocol !== 'https:' || url.username || url.password || url.port) return '';
+          if (!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(url.hostname)) return '';
+          return url.href;
+        } catch (_) {
+          return '';
+        }
+      }
+
       function safeImageSrc(img) {
         if (!img || typeof img !== 'string') return '';
         var trimmed = img.trim();
@@ -2237,7 +2252,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
         if (!img || !title) return null;
 
         var rawType = safeText(item.type, 30);
-        var type = ALLOWED_TYPES[rawType] ? rawType : (rawType || 'أخرى');
+        var type = ALLOWED_TYPES[rawType] ? rawType : 'أخرى';
 
         var rawSection = safeText(item.section, 16);
         var section = ALLOWED_SECTIONS[rawSection]
@@ -2266,8 +2281,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
           if (badge) pills.push(badge);
         }
 
-        var rawLink = safeText(item.link, 300);
-        var link = /^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/|$)/i.test(rawLink) ? rawLink : '';
+        var link = safeLink(item.link);
 
         return {
           id: safeText(item.id, 60),
@@ -2286,7 +2300,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
       function deduplicateWorks(list) {
         var seen = {};
         var out = [];
-        for (var i = 0; i < list.length; i++) {
+        for (var i = 0; i < list.length && out.length < 100; i++) {
           var w = normalizeWorkItem(list[i]);
           if (!w) continue;
           var key = w.img + '|' + w.title;
@@ -2870,7 +2884,7 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
           return;
         }
         try {
-          fetch('d8f2.json?v=' + Date.now(), { cache: 'no-store' })
+          fetch('d8f2.json?v=' + Date.now(), { cache: 'no-store', credentials: 'same-origin', referrerPolicy: 'same-origin' })
             .then(function (res) {
               if (!res.ok) throw new Error('missing');
               return res.json();
@@ -3237,7 +3251,9 @@ body .brand-lockup{gap:7px;text-align:start;flex:0 0 auto}
       var v = map[id];
       if (!v || current === id) return;
       current = id;
-      line.innerHTML = '<b>' + v[0] + ':</b> ' + v[1];
+      var speaker = document.createElement('b');
+      speaker.textContent = v[0] + ':';
+      line.replaceChildren(speaker, document.createTextNode(' ' + v[1]));
     }
     var wa = document.querySelector('.floating-wa');
     function onScroll() {

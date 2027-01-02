@@ -1,0 +1,4 @@
+Contact: https://instagram.com/ahmed.digital.iq
+Expires: 2028-01-02T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://ahahs1233-lgtm.github.io/.well-known/security.txt
