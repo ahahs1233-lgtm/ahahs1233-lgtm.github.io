@@ -1,1 +1,135 @@
-[{"id":"work-1797606343038","section":"apps","img":"work-1797606343038.jpg","title":"ديار | متجر أدوات منزلية","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796800402228","section":"apps","img":"work-1796800402228.jpg","title":"متجر كوزمتك وعطور","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796623916711","section":"apps","img":"work-1796623916711.jpg","title":"تطبيق طلة لمحلات الملابس","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796173713669","section":"apps","img":"work-1796173713669.jpg","title":"تطبيق نسيج لمحلات الملابس","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796169860244","section":"apps","img":"work-1796169860244.jpg","title":"تطبيق عيادة ابتسامة لعيادات الأسنان","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796168755489","section":"apps","img":"work-1796168755489.jpg","title":"تطبيق نادي قوة للنوادي الرياضية","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796167350114","section":"apps","img":"work-1796167350114.jpg","title":"تطبيق الفارس لصالونات الحلاقة","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796154326928","section":"apps","img":"work-1796154326928.jpg","title":"تطبيق أستاذي للمدرسين الخصوصيين","type":"تطبيقات","badge":"","tagline":""},{"id":"work-1796150311305","section":"apps","img":"work-1796152639977.jpg","title":"تطبيق ميزون عود لمحلات العطور","type":"تطبيقات","badge":"","tagline":""},{"id":"app-khaled","section":"apps","img":"p1.jpg","title":"تطبيق كوزمتك خالد المهندس","type":"متجر","badge":"شغل حقيقي","tagline":"جمالكِ الطبيعي يستحق الأفضل.. متجر كامل بيد زبونك، من التصفح للطلب","pills":["منتجات أصلية 100%","طلبات عبر واتساب","متوفر على آبل ستور"],"giantWord":"كوزمتك"},{"id":"app-thawq","section":"apps","img":"p3.jpg","title":"تطبيق ذوق للمطاعم","type":"مطاعم","badge":"نموذج تجريبي","tagline":"نموذج تجريبي لتطبيق مطاعم: منيو كامل بالأسعار وسلة طلبات للتوصيل أو الاستلام","pills":["منيو بالأسعار","سلة طلبات","توصيل أو استلام"],"giantWord":"ذوق"}]
+[
+  {
+    "id": "work-1797606343038",
+    "section": "apps",
+    "img": "work-1797606343038.jpg",
+    "title": "ديار | متجر أدوات منزلية",
+    "type": "تطبيقات",
+    "badge": "نموذج تجريبي",
+    "tagline": "",
+    "link": "https://ahmed-digital-homewares.netlify.app/",
+    "description": "تصفّح الأدوات المنزلية والديكور بواجهة عربية."
+  },
+  {
+    "id": "work-1796800402228",
+    "section": "apps",
+    "img": "work-1796800402228.jpg",
+    "title": "متجر كوزمتك وعطور",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-cosmetics.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796623916711",
+    "section": "apps",
+    "img": "work-1796623916711.jpg",
+    "title": "تطبيق طلة لمحلات الملابس",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-talla.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796173713669",
+    "section": "apps",
+    "img": "work-1796173713669.jpg",
+    "title": "تطبيق نسيج لمحلات الملابس",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-clothing1.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796169860244",
+    "section": "apps",
+    "img": "work-1796169860244.jpg",
+    "title": "تطبيق عيادة ابتسامة لعيادات الأسنان",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-dental.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796168755489",
+    "section": "apps",
+    "img": "work-1796168755489.jpg",
+    "title": "تطبيق نادي قوة للنوادي الرياضية",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-gym.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796167350114",
+    "section": "apps",
+    "img": "work-1796167350114.jpg",
+    "title": "تطبيق الفارس لصالونات الحلاقة",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-barber.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796154326928",
+    "section": "apps",
+    "img": "work-1796154326928.jpg",
+    "title": "تطبيق أستاذي للمدرسين الخصوصيين",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-ustadhi.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "work-1796150311305",
+    "section": "apps",
+    "img": "work-1796152639977.jpg",
+    "title": "تطبيق ميزون عود لمحلات العطور",
+    "type": "تطبيقات",
+    "badge": "",
+    "tagline": "",
+    "link": "https://ahmed-digital-perfume.netlify.app",
+    "description": ""
+  },
+  {
+    "id": "app-khaled",
+    "section": "apps",
+    "img": "p1.jpg",
+    "title": "تطبيق كوزمتك خالد المهندس",
+    "type": "متجر",
+    "badge": "شغل حقيقي",
+    "tagline": "جمالكِ الطبيعي يستحق الأفضل.. متجر كامل بيد زبونك، من التصفح للطلب",
+    "pills": [
+      "منتجات أصلية 100%",
+      "طلبات عبر واتساب",
+      "متوفر على آبل ستور"
+    ],
+    "giantWord": "كوزمتك",
+    "link": "https://kosmetik-khaled.lovable.app",
+    "description": "جمالكِ الطبيعي يستحق الأفضل.. متجر كامل بيد زبونك، من التصفح للطلب"
+  },
+  {
+    "id": "app-thawq",
+    "section": "apps",
+    "img": "p3.jpg",
+    "title": "تطبيق ذوق للمطاعم",
+    "type": "مطاعم",
+    "badge": "نموذج تجريبي",
+    "tagline": "نموذج تجريبي لتطبيق مطاعم: منيو كامل بالأسعار وسلة طلبات للتوصيل أو الاستلام",
+    "pills": [
+      "منيو بالأسعار",
+      "سلة طلبات",
+      "توصيل أو استلام"
+    ],
+    "giantWord": "ذوق",
+    "link": "https://ahmed-digital-restaurant.netlify.app",
+    "description": "نموذج تجريبي لتطبيق مطاعم: منيو كامل بالأسعار وسلة طلبات للتوصيل أو الاستلام"
+  }
+]
